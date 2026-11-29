@@ -1,7 +1,41 @@
 {
  "version": 1,
- "updated": "2026-11-28T13:09:52.477Z",
+ "updated": "2026-11-29T13:29:01.056Z",
  "shows": [
+  {
+   "feed": "https://feeds.simplecast.com/de_d93JT",
+   "title": "Αληθινά εγκλήματα",
+   "author": "LIFO PODCASTS",
+   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/95e5eebe-4807-4831-9b99-b883b9c35a79/3000x3000/lifo-pods-crimes-avatar-new.jpg?aid=rss_feed",
+   "language": "en",
+   "categories": [
+    "True Crime"
+   ],
+   "newest": 1795928400000
+  },
+  {
+   "feed": "https://feeds.libsyn.com/469428/rss",
+   "title": "Η Εφημερίδα των Συντακτών",
+   "author": "efsyn.gr",
+   "image": "https://static.libsyn.com/p/assets/0/0/4/1/00417316b13a588aa04421dee9605cbd/_Podcasts_2.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Arts"
+   ],
+   "newest": 1795879848000
+  },
+  {
+   "feed": "https://anchor.fm/s/10946c3dc/podcast/rss",
+   "title": "Μάθε Μύθο Κι Άστονε!",
+   "author": "Κωνσταντίνος Λουκόπουλος - The Mythologist",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44405999/44405999-1757665513821-c25a4cc6f4129.jpg",
+   "language": "el",
+   "categories": [
+    "Education"
+   ],
+   "newest": 1795873028000
+  },
   {
    "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
    "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
@@ -161,18 +195,6 @@
     "Comedy Interviews"
    ],
    "newest": 1795755600000
-  },
-  {
-   "feed": "https://feeds.libsyn.com/469428/rss",
-   "title": "Η Εφημερίδα των Συντακτών",
-   "author": "efsyn.gr",
-   "image": "https://static.libsyn.com/p/assets/0/0/4/1/00417316b13a588aa04421dee9605cbd/_Podcasts_2.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Arts"
-   ],
-   "newest": 1795727266000
   },
   {
    "feed": "https://feeds.simplecast.com/u14O25aF",
@@ -354,17 +376,6 @@
    "newest": 1795372138000
   },
   {
-   "feed": "https://feeds.simplecast.com/de_d93JT",
-   "title": "Αληθινά εγκλήματα",
-   "author": "LIFO PODCASTS",
-   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/95e5eebe-4807-4831-9b99-b883b9c35a79/3000x3000/lifo-pods-crimes-avatar-new.jpg?aid=rss_feed",
-   "language": "en",
-   "categories": [
-    "True Crime"
-   ],
-   "newest": 1795323600000
-  },
-  {
    "feed": "https://feeds.simplecast.com/nr4NPOXG",
    "title": "ΤΟ ΒΗΜΑ στην Ιστορία",
    "author": "Alter Ego Media",
@@ -445,17 +456,6 @@
    "newest": 1794974401000
   },
   {
-   "feed": "https://anchor.fm/s/10946c3dc/podcast/rss",
-   "title": "Μάθε Μύθο Κι Άστονε!",
-   "author": "Κωνσταντίνος Λουκόπουλος - The Mythologist",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44405999/44405999-1757665513821-c25a4cc6f4129.jpg",
-   "language": "el",
-   "categories": [
-    "Education"
-   ],
-   "newest": 1794482317000
-  },
-  {
    "feed": "https://feeds.simplecast.com/LyqX9RU0",
    "title": "Άκου την επιστήμη",
    "author": "LIFO PODCASTS, Γιάννης Πανταζόπουλος",
@@ -466,6 +466,20 @@
     "Education"
    ],
    "newest": 1793595600000
+  },
+  {
+   "feed": "https://rss.buzzsprout.com/1826628.rss",
+   "title": "Something Wicked",
+   "author": "Maria Vasilikou",
+   "image": "https://storage.buzzsprout.com/l4g4tyfu1uaozef3rtosn7qre7un?.jpg",
+   "language": "el",
+   "categories": [
+    "Comedy",
+    "Society",
+    "Culture",
+    "Education"
+   ],
+   "newest": 1795874400000
   },
   {
    "feed": "https://anchor.fm/s/6c166d4c/podcast/rss",
@@ -893,20 +907,6 @@
     "Books"
    ],
    "newest": 1795159800000
-  },
-  {
-   "feed": "https://rss.buzzsprout.com/1826628.rss",
-   "title": "Something Wicked",
-   "author": "Maria Vasilikou",
-   "image": "https://storage.buzzsprout.com/l4g4tyfu1uaozef3rtosn7qre7un?.jpg",
-   "language": "el",
-   "categories": [
-    "Comedy",
-    "Society",
-    "Culture",
-    "Education"
-   ],
-   "newest": 1795017600000
   },
   {
    "feed": "https://rss.buzzsprout.com/2006539.rss",
