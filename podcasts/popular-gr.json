@@ -1,7 +1,18 @@
 {
  "version": 1,
- "updated": "2026-11-30T15:37:30.224Z",
+ "updated": "2026-12-01T22:45:32.952Z",
  "shows": [
+  {
+   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
+   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
+   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
+   "language": "el",
+   "categories": [
+    "Comedy"
+   ],
+   "newest": 1796134082000
+  },
   {
    "feed": "https://feeds.simplecast.com/D5s7aCt_",
    "title": "Citizen @ Best 92.6",
@@ -16,18 +27,84 @@
     "Stand-up",
     "Music"
    ],
-   "newest": 1796043714000
+   "newest": 1796129858000
   },
   {
-   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
-   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
-   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
+   "feed": "https://feeds.acast.com/public/shows/5fa410322d9ce143ce36bfd7",
+   "title": "Ellinofreneia Official",
+   "author": "Digital Minds",
+   "image": "https://assets.pippa.io/shows/5fa410322d9ce143ce36bfd7/1612862979296-20f56c095f7db7830f47ab43ddaeefb8.jpeg",
    "language": "el",
    "categories": [
+    "News",
+    "Politics",
     "Comedy"
    ],
-   "newest": 1796043631000
+   "newest": 1796127609000
+  },
+  {
+   "feed": "https://feeds.libsyn.com/469428/rss",
+   "title": "Η Εφημερίδα των Συντακτών",
+   "author": "efsyn.gr",
+   "image": "https://static.libsyn.com/p/assets/0/0/4/1/00417316b13a588aa04421dee9605cbd/_Podcasts_2.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Arts"
+   ],
+   "newest": 1796124524000
+  },
+  {
+   "feed": "https://anchor.fm/s/7eb95540/podcast/rss",
+   "title": "Ράδιο 98.4",
+   "author": "Ράδιο 98.4",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/21160752/21160752-1728294434194-4729c808388ee.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "News Commentary"
+   ],
+   "newest": 1796119925000
+  },
+  {
+   "feed": "https://feeds.acast.com/public/shows/6017fdf9312dd56dd20b09ca",
+   "title": "Ράδιο «Κ» | Kathimerini",
+   "author": "Kathimerini",
+   "image": "https://assets.pippa.io/shows/6017fdf9312dd56dd20b09ca/de19d17b-83b1-4cd0-98aa-f960c6fa5132.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Politics",
+    "Society",
+    "Culture"
+   ],
+   "newest": 1796114342000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/LyqX9RU0",
+   "title": "Άκου την επιστήμη",
+   "author": "LIFO PODCASTS, Γιάννης Πανταζόπουλος",
+   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/983ccccb-378e-44eb-9622-9238cc07b3d2/3000x3000/pods-epistimi-avatar-newlow-2.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Science",
+    "Education"
+   ],
+   "newest": 1796101200000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/2x4Sf1Fu",
+   "title": "ΤΟ ΒΗΜΑ Σήμερα",
+   "author": "Alter Ego Media",
+   "image": "https://image.simplecastcdn.com/images/b4ef00a7-e69a-4e86-9ecf-4672cbd11ef0/f9d9e15a-300a-4f55-8229-a9e0b82f2ffb/3000x3000/to-bhma-shmera-podcast-cover.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "News",
+    "Daily News",
+    "News Commentary",
+    "Politics"
+   ],
+   "newest": 1796094000000
   },
   {
    "feed": "https://anchor.fm/s/b607dbac/podcast/rss",
@@ -53,31 +130,6 @@
    "newest": 1796043361000
   },
   {
-   "feed": "https://feeds.acast.com/public/shows/5fa410322d9ce143ce36bfd7",
-   "title": "Ellinofreneia Official",
-   "author": "Digital Minds",
-   "image": "https://assets.pippa.io/shows/5fa410322d9ce143ce36bfd7/1612862979296-20f56c095f7db7830f47ab43ddaeefb8.jpeg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Politics",
-    "Comedy"
-   ],
-   "newest": 1796040796000
-  },
-  {
-   "feed": "https://anchor.fm/s/7eb95540/podcast/rss",
-   "title": "Ράδιο 98.4",
-   "author": "Ράδιο 98.4",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/21160752/21160752-1728294434194-4729c808388ee.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "News Commentary"
-   ],
-   "newest": 1796033426000
-  },
-  {
    "feed": "https://feeds.simplecast.com/9PdxBfXu",
    "title": "Ιστορία μιας πόλης",
    "author": "LIFO PODCASTS",
@@ -90,20 +142,6 @@
     "Documentary"
    ],
    "newest": 1796014800000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/2x4Sf1Fu",
-   "title": "ΤΟ ΒΗΜΑ Σήμερα",
-   "author": "Alter Ego Media",
-   "image": "https://image.simplecastcdn.com/images/b4ef00a7-e69a-4e86-9ecf-4672cbd11ef0/f9d9e15a-300a-4f55-8229-a9e0b82f2ffb/3000x3000/to-bhma-shmera-podcast-cover.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "News",
-    "Daily News",
-    "News Commentary",
-    "Politics"
-   ],
-   "newest": 1796007600000
   },
   {
    "feed": "https://anchor.fm/s/1fab1610/podcast/rss",
@@ -127,18 +165,6 @@
     "True Crime"
    ],
    "newest": 1795928400000
-  },
-  {
-   "feed": "https://feeds.libsyn.com/469428/rss",
-   "title": "Η Εφημερίδα των Συντακτών",
-   "author": "efsyn.gr",
-   "image": "https://static.libsyn.com/p/assets/0/0/4/1/00417316b13a588aa04421dee9605cbd/_Podcasts_2.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Arts"
-   ],
-   "newest": 1795879848000
   },
   {
    "feed": "https://anchor.fm/s/10946c3dc/podcast/rss",
@@ -326,20 +352,6 @@
    "newest": 1795575600000
   },
   {
-   "feed": "https://feeds.acast.com/public/shows/6017fdf9312dd56dd20b09ca",
-   "title": "Ράδιο «Κ» | Kathimerini",
-   "author": "Kathimerini",
-   "image": "https://assets.pippa.io/shows/6017fdf9312dd56dd20b09ca/de19d17b-83b1-4cd0-98aa-f960c6fa5132.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Politics",
-    "Society",
-    "Culture"
-   ],
-   "newest": 1795521512000
-  },
-  {
    "feed": "https://www.spreaker.com/show/5179672/episodes/feed",
    "title": "GiatiOxi",
    "author": "Despina Kanakoglou",
@@ -456,28 +468,39 @@
    "newest": 1794974401000
   },
   {
-   "feed": "https://feeds.simplecast.com/LyqX9RU0",
-   "title": "Άκου την επιστήμη",
-   "author": "LIFO PODCASTS, Γιάννης Πανταζόπουλος",
-   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/983ccccb-378e-44eb-9622-9238cc07b3d2/3000x3000/pods-epistimi-avatar-newlow-2.jpg?aid=rss_feed",
+   "feed": "https://anchor.fm/s/112d0f44/podcast/rss",
+   "title": "Business Talks",
+   "author": "Business Review Greece",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/2781657/2781657-1735162596127-802a9d7d05008.jpg",
    "language": "el",
    "categories": [
-    "Science",
-    "Education"
+    "Business"
    ],
-   "newest": 1793595600000
+   "newest": 1796147216000
   },
   {
-   "feed": "https://feeds.acast.com/public/shows/61ebe716fd33c00012c9abe4",
-   "title": "Betarades Podcast",
-   "author": "Betarades.gr",
-   "image": "https://assets.pippa.io/shows/61ebe716fd33c00012c9abe4/1779955049458-e95092e3-71e5-4970-b76b-671dcf8ed622.jpeg",
+   "feed": "https://anchor.fm/s/6c166d4c/podcast/rss",
+   "title": "The All-Arounders",
+   "author": "TArounders",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/18034091/18034091-1725277704829-e927ad8c5bbe1.jpg",
    "language": "el",
    "categories": [
     "Sports",
-    "Football"
+    "Basketball"
    ],
-   "newest": 1796052653000
+   "newest": 1796141344000
+  },
+  {
+   "feed": "https://sacredbelt.com/feed/calcio-sbagliato",
+   "title": "Calcio Sbagliato",
+   "author": "Δημήτρης Χρυσικός, Στέλιος Καρακάσης",
+   "image": "https://d1e23wl0ezkmb7.cloudfront.net/calcio-sbagliato/logo-watermarked.jpg",
+   "language": "el-gr",
+   "categories": [
+    "Sports",
+    "Soccer"
+   ],
+   "newest": 1796139000000
   },
   {
    "feed": "https://feeds.transistor.fm/623baa3d-d91e-4bab-bd4b-a9cab93ba51a",
@@ -490,7 +513,42 @@
     "Politics",
     "News Commentary"
    ],
-   "newest": 1796048451000
+   "newest": 1796137191000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/r02Ugxuo",
+   "title": "ATHENS VOICE Podcast",
+   "author": "ATHENS VOICE",
+   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Arts",
+    "Music"
+   ],
+   "newest": 1796129150000
+  },
+  {
+   "feed": "https://anchor.fm/s/ccc0c5c/podcast/rss",
+   "title": "3 στον αέρα",
+   "author": "Insomnia.gr",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded/2046991/2046991-1600186770497-f54057cc73e2d.jpg",
+   "language": "el",
+   "categories": [
+    "Technology"
+   ],
+   "newest": 1796128200000
+  },
+  {
+   "feed": "https://feeds.acast.com/public/shows/63d3cf10352a2600114f83e9",
+   "title": "Pick 'n' Popa",
+   "author": "Betarades.gr | Μένεγος - Καραμάνης",
+   "image": "https://assets.pippa.io/shows/63d3cf10352a2600114f83e9/1674827514158-d1d6aa42b17b6428061c1d3ff3746ddd.jpeg",
+   "language": "el",
+   "categories": [
+    "Sports",
+    "Basketball"
+   ],
+   "newest": 1796126423000
   },
   {
    "feed": "https://rss.buzzsprout.com/1904089.rss",
@@ -505,7 +563,58 @@
     "Arts",
     "Books"
    ],
-   "newest": 1796047200000
+   "newest": 1796122800000
+  },
+  {
+   "feed": "https://anchor.fm/s/10a6c69b0/podcast/rss",
+   "title": "H κατάσταση των πραγμάτων",
+   "author": "LiFO PODCASTS",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44598444/44598444-1760362681309-59aae2bcb03b7.jpg",
+   "language": "el",
+   "categories": [
+    "Society",
+    "Culture"
+   ],
+   "newest": 1796101200000
+  },
+  {
+   "feed": "https://rss.buzzsprout.com/2021218.rss",
+   "title": "Επιεικείς Έφηβοι",
+   "author": "Λευτέρης & Αντώνης",
+   "image": "https://storage.buzzsprout.com/7f46uxqzowewf70n5yjcfevmpodz?.jpg",
+   "language": "el",
+   "categories": [
+    "Comedy",
+    "TV",
+    "Film",
+    "Music",
+    "Music History"
+   ],
+   "newest": 1796094000000
+  },
+  {
+   "feed": "https://feeds.feedburner.com/mpogiopoulos",
+   "title": "Νίκος Μπογιόπουλος",
+   "author": "Νίκος Μπογιόπουλος",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37380521/37380521-1681924821198-90f42f2f4ddf8.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Politics"
+   ],
+   "newest": 1796087771000
+  },
+  {
+   "feed": "https://feeds.acast.com/public/shows/61ebe716fd33c00012c9abe4",
+   "title": "Betarades Podcast",
+   "author": "Betarades.gr",
+   "image": "https://assets.pippa.io/shows/61ebe716fd33c00012c9abe4/1779955049458-e95092e3-71e5-4970-b76b-671dcf8ed622.jpeg",
+   "language": "el",
+   "categories": [
+    "Sports",
+    "Football"
+   ],
+   "newest": 1796052653000
   },
   {
    "feed": "https://anchor.fm/s/100880c24/podcast/rss",
@@ -534,18 +643,6 @@
    "newest": 1795874400000
   },
   {
-   "feed": "https://anchor.fm/s/6c166d4c/podcast/rss",
-   "title": "The All-Arounders",
-   "author": "TArounders",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/18034091/18034091-1725277704829-e927ad8c5bbe1.jpg",
-   "language": "el",
-   "categories": [
-    "Sports",
-    "Basketball"
-   ],
-   "newest": 1795869402000
-  },
-  {
    "feed": "https://anchor.fm/s/97668b8/podcast/rss",
    "title": "The Podbusters",
    "author": "The Podbusters",
@@ -566,18 +663,6 @@
    "categories": [
     "Health",
     "Fitness"
-   ],
-   "newest": 1795858200000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/r02Ugxuo",
-   "title": "ATHENS VOICE Podcast",
-   "author": "ATHENS VOICE",
-   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Arts",
-    "Music"
    ],
    "newest": 1795858200000
   },
@@ -604,18 +689,6 @@
     "Stories for Kids"
    ],
    "newest": 1795842011000
-  },
-  {
-   "feed": "https://feeds.feedburner.com/mpogiopoulos",
-   "title": "Νίκος Μπογιόπουλος",
-   "author": "Νίκος Μπογιόπουλος",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37380521/37380521-1681924821198-90f42f2f4ddf8.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Politics"
-   ],
-   "newest": 1795816170000
   },
   {
    "feed": "https://anchor.fm/s/7c5d3ec4/podcast/rss",
@@ -678,21 +751,6 @@
     "Fashion"
    ],
    "newest": 1795705200000
-  },
-  {
-   "feed": "https://rss.buzzsprout.com/2021218.rss",
-   "title": "Επιεικείς Έφηβοι",
-   "author": "Λευτέρης & Αντώνης",
-   "image": "https://storage.buzzsprout.com/7f46uxqzowewf70n5yjcfevmpodz?.jpg",
-   "language": "el",
-   "categories": [
-    "Comedy",
-    "TV",
-    "Film",
-    "Music",
-    "Music History"
-   ],
-   "newest": 1795694400000
   },
   {
    "feed": "https://anchor.fm/s/1007a113c/podcast/rss",
@@ -769,40 +827,6 @@
    "newest": 1795586400000
   },
   {
-   "feed": "https://anchor.fm/s/112d0f44/podcast/rss",
-   "title": "Business Talks",
-   "author": "Business Review Greece",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/2781657/2781657-1735162596127-802a9d7d05008.jpg",
-   "language": "el",
-   "categories": [
-    "Business"
-   ],
-   "newest": 1795542167000
-  },
-  {
-   "feed": "https://anchor.fm/s/ccc0c5c/podcast/rss",
-   "title": "3 στον αέρα",
-   "author": "Insomnia.gr",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded/2046991/2046991-1600186770497-f54057cc73e2d.jpg",
-   "language": "el",
-   "categories": [
-    "Technology"
-   ],
-   "newest": 1795536382000
-  },
-  {
-   "feed": "https://sacredbelt.com/feed/calcio-sbagliato",
-   "title": "Calcio Sbagliato",
-   "author": "Δημήτρης Χρυσικός, Στέλιος Καρακάσης",
-   "image": "https://d1e23wl0ezkmb7.cloudfront.net/calcio-sbagliato/logo-watermarked.jpg",
-   "language": "el-gr",
-   "categories": [
-    "Sports",
-    "Soccer"
-   ],
-   "newest": 1795530600000
-  },
-  {
    "feed": "https://anchor.fm/s/f7e7f7c8/podcast/rss",
    "title": "Beyond Podcast",
    "author": "Dimitris Baltakos",
@@ -813,30 +837,6 @@
     "Culture"
    ],
    "newest": 1795524333000
-  },
-  {
-   "feed": "https://feeds.acast.com/public/shows/63d3cf10352a2600114f83e9",
-   "title": "Pick 'n' Popa",
-   "author": "Betarades.gr | Μένεγος - Καραμάνης",
-   "image": "https://assets.pippa.io/shows/63d3cf10352a2600114f83e9/1674827514158-d1d6aa42b17b6428061c1d3ff3746ddd.jpeg",
-   "language": "el",
-   "categories": [
-    "Sports",
-    "Basketball"
-   ],
-   "newest": 1795524171000
-  },
-  {
-   "feed": "https://anchor.fm/s/10a6c69b0/podcast/rss",
-   "title": "H κατάσταση των πραγμάτων",
-   "author": "LiFO PODCASTS",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44598444/44598444-1760362681309-59aae2bcb03b7.jpg",
-   "language": "el",
-   "categories": [
-    "Society",
-    "Culture"
-   ],
-   "newest": 1795512121000
   },
   {
    "feed": "https://feeds.simplecast.com/SMLsKAoX",
@@ -1096,7 +1096,7 @@
       "Stand-up",
       "Music"
      ],
-     "newest": 1796043714000
+     "newest": 1796129858000
     }
    ]
   },
@@ -1120,7 +1120,7 @@
       "News",
       "News Commentary"
      ],
-     "newest": 1796033426000
+     "newest": 1796119925000
     }
    ]
   },
@@ -1142,7 +1142,7 @@
      "categories": [
       "Music"
      ],
-     "newest": 1796040708000
+     "newest": 1796122002000
     }
    ]
   }
@@ -1152,6 +1152,18 @@
    "name": "Sacred Belt",
    "image": "https://d1e23wl0ezkmb7.cloudfront.net/koinonika-anetoimos/logo-watermarked.jpg",
    "shows": [
+    {
+     "feed": "https://sacredbelt.com/feed/calcio-sbagliato",
+     "title": "Calcio Sbagliato",
+     "author": "Δημήτρης Χρυσικός, Στέλιος Καρακάσης",
+     "image": "https://d1e23wl0ezkmb7.cloudfront.net/calcio-sbagliato/logo-watermarked.jpg",
+     "language": "el-gr",
+     "categories": [
+      "Sports",
+      "Soccer"
+     ],
+     "newest": 1796139000000
+    },
     {
      "feed": "https://sacredbelt.com/feed/kati-na-kaiei",
      "title": "ΚΑΤΙ ΝΑ ΚΑΙΕΙ",
@@ -1175,18 +1187,6 @@
       "Improv"
      ],
      "newest": 1795698000000
-    },
-    {
-     "feed": "https://sacredbelt.com/feed/calcio-sbagliato",
-     "title": "Calcio Sbagliato",
-     "author": "Δημήτρης Χρυσικός, Στέλιος Καρακάσης",
-     "image": "https://d1e23wl0ezkmb7.cloudfront.net/calcio-sbagliato/logo-watermarked.jpg",
-     "language": "el-gr",
-     "categories": [
-      "Sports",
-      "Soccer"
-     ],
-     "newest": 1795530600000
     },
     {
      "feed": "https://sacredbelt.com/feed/the-film-pit",
