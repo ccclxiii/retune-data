@@ -1,17 +1,32 @@
 {
  "version": 1,
- "updated": "2026-12-01T22:45:32.952Z",
+ "updated": "2026-12-03T03:56:13.681Z",
  "shows": [
   {
-   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
-   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
-   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
+   "feed": "https://feeds.simplecast.com/2x4Sf1Fu",
+   "title": "ΤΟ ΒΗΜΑ Σήμερα",
+   "author": "Alter Ego Media",
+   "image": "https://image.simplecastcdn.com/images/b4ef00a7-e69a-4e86-9ecf-4672cbd11ef0/f9d9e15a-300a-4f55-8229-a9e0b82f2ffb/3000x3000/to-bhma-shmera-podcast-cover.jpg?aid=rss_feed",
    "language": "el",
    "categories": [
-    "Comedy"
+    "News",
+    "Daily News",
+    "News Commentary",
+    "Politics"
    ],
-   "newest": 1796134082000
+   "newest": 1796266800000
+  },
+  {
+   "feed": "https://anchor.fm/s/1fab1610/podcast/rss",
+   "title": "Shot Clock Podcast",
+   "author": "Shot Clock",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/5213060/5213060-1604508154601-0dae624ad56e7.jpg",
+   "language": "el",
+   "categories": [
+    "Sports",
+    "Basketball"
+   ],
+   "newest": 1796230830000
   },
   {
    "feed": "https://feeds.simplecast.com/D5s7aCt_",
@@ -27,7 +42,7 @@
     "Stand-up",
     "Music"
    ],
-   "newest": 1796129858000
+   "newest": 1796215667000
   },
   {
    "feed": "https://feeds.acast.com/public/shows/5fa410322d9ce143ce36bfd7",
@@ -40,7 +55,64 @@
     "Politics",
     "Comedy"
    ],
-   "newest": 1796127609000
+   "newest": 1796212899000
+  },
+  {
+   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
+   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
+   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
+   "language": "el",
+   "categories": [
+    "Comedy"
+   ],
+   "newest": 1796210888000
+  },
+  {
+   "feed": "https://anchor.fm/s/7eb95540/podcast/rss",
+   "title": "Ράδιο 98.4",
+   "author": "Ράδιο 98.4",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/21160752/21160752-1728294434194-4729c808388ee.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "News Commentary"
+   ],
+   "newest": 1796206043000
+  },
+  {
+   "feed": "https://anchor.fm/s/f2708404/podcast/rss",
+   "title": "Rainbow Mermaids",
+   "author": "Rainbow Mermaids",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40574601/40574601-1729011654360-06aabfd793d18.jpg",
+   "language": "el",
+   "categories": [
+    "Education"
+   ],
+   "newest": 1796203080000
+  },
+  {
+   "feed": "https://anchor.fm/s/fb3029a0/podcast/rss",
+   "title": "Βελανίδια κανείς;",
+   "author": "Λευτέρης Κοκκίνης",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42042376/42042376-1765919557098-7c88b8998416.jpg",
+   "language": "el",
+   "categories": [
+    "History"
+   ],
+   "newest": 1796184001000
+  },
+  {
+   "feed": "https://anchor.fm/s/15c65420/podcast/rss",
+   "title": "Μάθε το παιχνίδι του χρήματος | Game of Money",
+   "author": "Alexios Vandoros",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/3553192/3553192-1682752395983-194398fd1296.jpg",
+   "language": "el",
+   "categories": [
+    "Business",
+    "Entrepreneurship"
+   ],
+   "newest": 1796180400000
   },
   {
    "feed": "https://feeds.libsyn.com/469428/rss",
@@ -53,18 +125,6 @@
     "Arts"
    ],
    "newest": 1796124524000
-  },
-  {
-   "feed": "https://anchor.fm/s/7eb95540/podcast/rss",
-   "title": "Ράδιο 98.4",
-   "author": "Ράδιο 98.4",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/21160752/21160752-1728294434194-4729c808388ee.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "News Commentary"
-   ],
-   "newest": 1796119925000
   },
   {
    "feed": "https://feeds.acast.com/public/shows/6017fdf9312dd56dd20b09ca",
@@ -91,20 +151,6 @@
     "Education"
    ],
    "newest": 1796101200000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/2x4Sf1Fu",
-   "title": "ΤΟ ΒΗΜΑ Σήμερα",
-   "author": "Alter Ego Media",
-   "image": "https://image.simplecastcdn.com/images/b4ef00a7-e69a-4e86-9ecf-4672cbd11ef0/f9d9e15a-300a-4f55-8229-a9e0b82f2ffb/3000x3000/to-bhma-shmera-podcast-cover.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "News",
-    "Daily News",
-    "News Commentary",
-    "Politics"
-   ],
-   "newest": 1796094000000
   },
   {
    "feed": "https://anchor.fm/s/b607dbac/podcast/rss",
@@ -142,18 +188,6 @@
     "Documentary"
    ],
    "newest": 1796014800000
-  },
-  {
-   "feed": "https://anchor.fm/s/1fab1610/podcast/rss",
-   "title": "Shot Clock Podcast",
-   "author": "Shot Clock",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/5213060/5213060-1604508154601-0dae624ad56e7.jpg",
-   "language": "el",
-   "categories": [
-    "Sports",
-    "Basketball"
-   ],
-   "newest": 1795998275000
   },
   {
    "feed": "https://feeds.simplecast.com/de_d93JT",
@@ -329,29 +363,6 @@
    "newest": 1795640612000
   },
   {
-   "feed": "https://anchor.fm/s/f2708404/podcast/rss",
-   "title": "Rainbow Mermaids",
-   "author": "Rainbow Mermaids",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40574601/40574601-1729011654360-06aabfd793d18.jpg",
-   "language": "el",
-   "categories": [
-    "Education"
-   ],
-   "newest": 1795596383000
-  },
-  {
-   "feed": "https://anchor.fm/s/15c65420/podcast/rss",
-   "title": "Μάθε το παιχνίδι του χρήματος | Game of Money",
-   "author": "Alexios Vandoros",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/3553192/3553192-1682752395983-194398fd1296.jpg",
-   "language": "el",
-   "categories": [
-    "Business",
-    "Entrepreneurship"
-   ],
-   "newest": 1795575600000
-  },
-  {
    "feed": "https://www.spreaker.com/show/5179672/episodes/feed",
    "title": "GiatiOxi",
    "author": "Despina Kanakoglou",
@@ -457,15 +468,104 @@
    "newest": 1795016946000
   },
   {
-   "feed": "https://anchor.fm/s/fb3029a0/podcast/rss",
-   "title": "Βελανίδια κανείς;",
-   "author": "Λευτέρης Κοκκίνης",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42042376/42042376-1765919557098-7c88b8998416.jpg",
+   "feed": "https://feed.podbean.com/miastigmiparafrosinis/feed.xml",
+   "title": "Μια στιγμή παραφροσύνης",
+   "author": "Christos Sotirakopoulos",
+   "image": "https://pbcdn1.podbean.com/imglogo/image-logo/19197671/Mia_Stigmi_Parafrosinis_Cover_7giiv.jpg",
    "language": "el",
    "categories": [
-    "History"
+    "Sports"
    ],
-   "newest": 1794974401000
+   "newest": 1796257800000
+  },
+  {
+   "feed": "https://feeds.feedburner.com/mpogiopoulos",
+   "title": "Νίκος Μπογιόπουλος",
+   "author": "Νίκος Μπογιόπουλος",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37380521/37380521-1681924821198-90f42f2f4ddf8.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Politics"
+   ],
+   "newest": 1796239073000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/r02Ugxuo",
+   "title": "ATHENS VOICE Podcast",
+   "author": "ATHENS VOICE",
+   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Arts",
+    "Music"
+   ],
+   "newest": 1796232600000
+  },
+  {
+   "feed": "https://anchor.fm/s/f7e7f7c8/podcast/rss",
+   "title": "Beyond Podcast",
+   "author": "Dimitris Baltakos",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41491746/41491746-1744539598660-6f9a71e4ec232.jpg",
+   "language": "el",
+   "categories": [
+    "Society",
+    "Culture"
+   ],
+   "newest": 1796226438000
+  },
+  {
+   "feed": "https://feeds.acast.com/public/shows/6a2a988285cf45e0eb7d6573",
+   "title": "K Politics",
+   "author": "Kathimerini",
+   "image": "https://assets.pippa.io/shows/6a2a988285cf45e0eb7d6573/1781184432594-2012f289-7a85-4da1-a9b4-0eaf2391b9fd.jpeg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Politics",
+    "Business News",
+    "Daily News"
+   ],
+   "newest": 1796223600000
+  },
+  {
+   "feed": "https://rss.buzzsprout.com/1904089.rss",
+   "title": "Τα podcasts του Newshub.gr",
+   "author": "newshub.gr",
+   "image": "https://storage.buzzsprout.com/f517efsql03xpag6ewq9q4fns2u6?.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "News Commentary",
+    "Science",
+    "Arts",
+    "Books"
+   ],
+   "newest": 1796223600000
+  },
+  {
+   "feed": "https://feeds.transistor.fm/623baa3d-d91e-4bab-bd4b-a9cab93ba51a",
+   "title": "Η Φάρμα των Ζώων",
+   "author": "ThePressProject",
+   "image": "https://img.transistorcdn.com/4BkcWBMCTzh7vbuZ-Xusq0HiU92xoitUSatRsK0O5U8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iNjQ4/NjQ1MGY2MjUzZWNj/ZmFjYzNlNzAxNWFm/OWExZC5wbmc.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Politics",
+    "News Commentary"
+   ],
+   "newest": 1796219800000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/YHMGXfHj",
+   "title": "Το Podcast του Οδυσσέα Ιωάννου",
+   "author": "NEWS24/7 | Οδυσσέας Ιωάννου",
+   "image": "https://image.simplecastcdn.com/images/d59cf192-92a4-47c4-b72c-3496b0875f3e/76b1ec13-333d-48e9-951f-9fc36a914dc2/3000x3000/odisseas-ioannou-podcast-cover-20-1.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Arts"
+   ],
+   "newest": 1796196327000
   },
   {
    "feed": "https://anchor.fm/s/112d0f44/podcast/rss",
@@ -503,31 +603,6 @@
    "newest": 1796139000000
   },
   {
-   "feed": "https://feeds.transistor.fm/623baa3d-d91e-4bab-bd4b-a9cab93ba51a",
-   "title": "Η Φάρμα των Ζώων",
-   "author": "ThePressProject",
-   "image": "https://img.transistorcdn.com/4BkcWBMCTzh7vbuZ-Xusq0HiU92xoitUSatRsK0O5U8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iNjQ4/NjQ1MGY2MjUzZWNj/ZmFjYzNlNzAxNWFm/OWExZC5wbmc.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Politics",
-    "News Commentary"
-   ],
-   "newest": 1796137191000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/r02Ugxuo",
-   "title": "ATHENS VOICE Podcast",
-   "author": "ATHENS VOICE",
-   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Arts",
-    "Music"
-   ],
-   "newest": 1796129150000
-  },
-  {
    "feed": "https://anchor.fm/s/ccc0c5c/podcast/rss",
    "title": "3 στον αέρα",
    "author": "Insomnia.gr",
@@ -549,21 +624,6 @@
     "Basketball"
    ],
    "newest": 1796126423000
-  },
-  {
-   "feed": "https://rss.buzzsprout.com/1904089.rss",
-   "title": "Τα podcasts του Newshub.gr",
-   "author": "newshub.gr",
-   "image": "https://storage.buzzsprout.com/f517efsql03xpag6ewq9q4fns2u6?.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "News Commentary",
-    "Science",
-    "Arts",
-    "Books"
-   ],
-   "newest": 1796122800000
   },
   {
    "feed": "https://anchor.fm/s/10a6c69b0/podcast/rss",
@@ -591,18 +651,6 @@
     "Music History"
    ],
    "newest": 1796094000000
-  },
-  {
-   "feed": "https://feeds.feedburner.com/mpogiopoulos",
-   "title": "Νίκος Μπογιόπουλος",
-   "author": "Νίκος Μπογιόπουλος",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37380521/37380521-1681924821198-90f42f2f4ddf8.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Politics"
-   ],
-   "newest": 1796087771000
   },
   {
    "feed": "https://feeds.acast.com/public/shows/61ebe716fd33c00012c9abe4",
@@ -789,54 +837,6 @@
     "Comedy"
    ],
    "newest": 1795668900000
-  },
-  {
-   "feed": "https://feed.podbean.com/miastigmiparafrosinis/feed.xml",
-   "title": "Μια στιγμή παραφροσύνης",
-   "author": "Christos Sotirakopoulos",
-   "image": "https://pbcdn1.podbean.com/imglogo/image-logo/19197671/Mia_Stigmi_Parafrosinis_Cover_7giiv.jpg",
-   "language": "el",
-   "categories": [
-    "Sports"
-   ],
-   "newest": 1795653000000
-  },
-  {
-   "feed": "https://feeds.acast.com/public/shows/6a2a988285cf45e0eb7d6573",
-   "title": "K Politics",
-   "author": "Kathimerini",
-   "image": "https://assets.pippa.io/shows/6a2a988285cf45e0eb7d6573/1781184432594-2012f289-7a85-4da1-a9b4-0eaf2391b9fd.jpeg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Politics",
-    "Business News",
-    "Daily News"
-   ],
-   "newest": 1795621117000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/YHMGXfHj",
-   "title": "Το Podcast του Οδυσσέα Ιωάννου",
-   "author": "NEWS24/7 | Οδυσσέας Ιωάννου",
-   "image": "https://image.simplecastcdn.com/images/d59cf192-92a4-47c4-b72c-3496b0875f3e/76b1ec13-333d-48e9-951f-9fc36a914dc2/3000x3000/odisseas-ioannou-podcast-cover-20-1.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Arts"
-   ],
-   "newest": 1795586400000
-  },
-  {
-   "feed": "https://anchor.fm/s/f7e7f7c8/podcast/rss",
-   "title": "Beyond Podcast",
-   "author": "Dimitris Baltakos",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41491746/41491746-1744539598660-6f9a71e4ec232.jpg",
-   "language": "el",
-   "categories": [
-    "Society",
-    "Culture"
-   ],
-   "newest": 1795524333000
   },
   {
    "feed": "https://feeds.simplecast.com/SMLsKAoX",
@@ -1096,7 +1096,7 @@
       "Stand-up",
       "Music"
      ],
-     "newest": 1796129858000
+     "newest": 1796215667000
     }
    ]
   },
@@ -1120,7 +1120,7 @@
       "News",
       "News Commentary"
      ],
-     "newest": 1796119925000
+     "newest": 1796206043000
     }
    ]
   },
@@ -1142,7 +1142,7 @@
      "categories": [
       "Music"
      ],
-     "newest": 1796122002000
+     "newest": 1796208739000
     }
    ]
   }
