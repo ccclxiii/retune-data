@@ -1,7 +1,65 @@
 {
  "version": 1,
- "updated": "2026-12-05T13:27:28.788Z",
+ "updated": "2026-12-06T13:38:25.733Z",
  "shows": [
+  {
+   "feed": "https://podcast.moviementa.com/@infowar/feed.xml",
+   "title": "INFOWAR",
+   "author": "Aris Chatzistefanou",
+   "image": "https://podcast.moviementa.com/media/podcasts/infowar/cover_feed.jpg",
+   "language": "el",
+   "categories": [
+    "News"
+   ],
+   "newest": 1796563943000
+  },
+  {
+   "feed": "https://anchor.fm/s/117ed70e8/podcast/rss",
+   "title": "Explainer",
+   "author": "NEWS 24/7 | Σταύρος Διοσκουρίδης",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46864042/46864042-1790956284652-0a9815c150e98.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Daily News"
+   ],
+   "newest": 1796544000000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/de_d93JT",
+   "title": "Αληθινά εγκλήματα",
+   "author": "LIFO PODCASTS",
+   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/95e5eebe-4807-4831-9b99-b883b9c35a79/3000x3000/lifo-pods-crimes-avatar-new.jpg?aid=rss_feed",
+   "language": "en",
+   "categories": [
+    "True Crime"
+   ],
+   "newest": 1796515075000
+  },
+  {
+   "feed": "https://feeds.libsyn.com/469428/rss",
+   "title": "Η Εφημερίδα των Συντακτών",
+   "author": "efsyn.gr",
+   "image": "https://static.libsyn.com/p/assets/0/0/4/1/00417316b13a588aa04421dee9605cbd/_Podcasts_2.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Arts"
+   ],
+   "newest": 1796494447000
+  },
+  {
+   "feed": "https://anchor.fm/s/1fab1610/podcast/rss",
+   "title": "Shot Clock Podcast",
+   "author": "Shot Clock",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/5213060/5213060-1604508154601-0dae624ad56e7.jpg",
+   "language": "el",
+   "categories": [
+    "Sports",
+    "Basketball"
+   ],
+   "newest": 1796488152000
+  },
   {
    "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
    "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
@@ -62,18 +120,6 @@
    "newest": 1796428661000
   },
   {
-   "feed": "https://feeds.libsyn.com/469428/rss",
-   "title": "Η Εφημερίδα των Συντακτών",
-   "author": "efsyn.gr",
-   "image": "https://static.libsyn.com/p/assets/0/0/4/1/00417316b13a588aa04421dee9605cbd/_Podcasts_2.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Arts"
-   ],
-   "newest": 1796395507000
-  },
-  {
    "feed": "https://anchor.fm/s/b607dbac/podcast/rss",
    "title": "Θα Σας Ειδοποιήσουμε",
    "author": "Κωνσταντίνος Κίντζιος - Σπύρος Ανδριανός",
@@ -126,18 +172,6 @@
    "newest": 1796377916000
   },
   {
-   "feed": "https://anchor.fm/s/117ed70e8/podcast/rss",
-   "title": "Explainer",
-   "author": "NEWS 24/7 | Σταύρος Διοσκουρίδης",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46864042/46864042-1790956284652-0a9815c150e98.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Daily News"
-   ],
-   "newest": 1796367600000
-  },
-  {
    "feed": "https://feeds.simplecast.com/2x4Sf1Fu",
    "title": "ΤΟ ΒΗΜΑ Σήμερα",
    "author": "Alter Ego Media",
@@ -150,18 +184,6 @@
     "Politics"
    ],
    "newest": 1796353200000
-  },
-  {
-   "feed": "https://anchor.fm/s/1fab1610/podcast/rss",
-   "title": "Shot Clock Podcast",
-   "author": "Shot Clock",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/5213060/5213060-1604508154601-0dae624ad56e7.jpg",
-   "language": "el",
-   "categories": [
-    "Sports",
-    "Basketball"
-   ],
-   "newest": 1796337345000
   },
   {
    "feed": "https://anchor.fm/s/f214213c/podcast/rss",
@@ -337,17 +359,6 @@
    "newest": 1796014800000
   },
   {
-   "feed": "https://feeds.simplecast.com/de_d93JT",
-   "title": "Αληθινά εγκλήματα",
-   "author": "LIFO PODCASTS",
-   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/95e5eebe-4807-4831-9b99-b883b9c35a79/3000x3000/lifo-pods-crimes-avatar-new.jpg?aid=rss_feed",
-   "language": "en",
-   "categories": [
-    "True Crime"
-   ],
-   "newest": 1795928400000
-  },
-  {
    "feed": "https://anchor.fm/s/10946c3dc/podcast/rss",
    "title": "Μάθε Μύθο Κι Άστονε!",
    "author": "Κωνσταντίνος Λουκόπουλος - The Mythologist",
@@ -442,17 +453,6 @@
    "newest": 1795408200000
   },
   {
-   "feed": "https://podcast.moviementa.com/@infowar/feed.xml",
-   "title": "INFOWAR",
-   "author": "Aris Chatzistefanou",
-   "image": "https://podcast.moviementa.com/media/podcasts/infowar/cover_feed.jpg",
-   "language": "el",
-   "categories": [
-    "News"
-   ],
-   "newest": 1795372138000
-  },
-  {
    "feed": "https://feeds.simplecast.com/nr4NPOXG",
    "title": "ΤΟ ΒΗΜΑ στην Ιστορία",
    "author": "Alter Ego Media",
@@ -466,6 +466,57 @@
     "Culture"
    ],
    "newest": 1795323600000
+  },
+  {
+   "feed": "https://anchor.fm/s/6c166d4c/podcast/rss",
+   "title": "The All-Arounders",
+   "author": "TArounders",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/18034091/18034091-1725277704829-e927ad8c5bbe1.jpg",
+   "language": "el",
+   "categories": [
+    "Sports",
+    "Basketball"
+   ],
+   "newest": 1796557558000
+  },
+  {
+   "feed": "https://rss.buzzsprout.com/1904089.rss",
+   "title": "Τα podcasts του Newshub.gr",
+   "author": "newshub.gr",
+   "image": "https://storage.buzzsprout.com/f517efsql03xpag6ewq9q4fns2u6?.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "News Commentary",
+    "Science",
+    "Arts",
+    "Books"
+   ],
+   "newest": 1796551200000
+  },
+  {
+   "feed": "https://anchor.fm/s/100880c24/podcast/rss",
+   "title": "Μυθιστορίες",
+   "author": "christinabravou",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42938833/42938833-1770398108494-3879584d51503.jpg",
+   "language": "el",
+   "categories": [
+    "Arts",
+    "Books"
+   ],
+   "newest": 1796540400000
+  },
+  {
+   "feed": "https://anchor.fm/s/de0c2a40/podcast/rss",
+   "title": "Militaire.gr",
+   "author": "Militaire.gr",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/37153392/37153392-1754720259651-ff4e4b608b5f5.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "News Commentary"
+   ],
+   "newest": 1796487721000
   },
   {
    "feed": "https://anchor.fm/s/10b0cc1bc/podcast/rss",
@@ -492,18 +543,6 @@
    "newest": 1796463000000
   },
   {
-   "feed": "https://anchor.fm/s/de0c2a40/podcast/rss",
-   "title": "Militaire.gr",
-   "author": "Militaire.gr",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/37153392/37153392-1754720259651-ff4e4b608b5f5.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "News Commentary"
-   ],
-   "newest": 1796461740000
-  },
-  {
    "feed": "https://anchor.fm/s/1017fbb2c/podcast/rss",
    "title": "Ο κόσμος και η Ελλάδα",
    "author": "ΣΚΑΪ Podcasts | Άρης Πορτοσάλτε",
@@ -513,33 +552,6 @@
     "News"
    ],
    "newest": 1796458500000
-  },
-  {
-   "feed": "https://anchor.fm/s/100880c24/podcast/rss",
-   "title": "Μυθιστορίες",
-   "author": "christinabravou",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42938833/42938833-1770398108494-3879584d51503.jpg",
-   "language": "el",
-   "categories": [
-    "Arts",
-    "Books"
-   ],
-   "newest": 1796454000000
-  },
-  {
-   "feed": "https://rss.buzzsprout.com/1904089.rss",
-   "title": "Τα podcasts του Newshub.gr",
-   "author": "newshub.gr",
-   "image": "https://storage.buzzsprout.com/f517efsql03xpag6ewq9q4fns2u6?.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "News Commentary",
-    "Science",
-    "Arts",
-    "Books"
-   ],
-   "newest": 1796403600000
   },
   {
    "feed": "https://feeds.transistor.fm/623baa3d-d91e-4bab-bd4b-a9cab93ba51a",
@@ -740,18 +752,6 @@
     "Business"
    ],
    "newest": 1796147216000
-  },
-  {
-   "feed": "https://anchor.fm/s/6c166d4c/podcast/rss",
-   "title": "The All-Arounders",
-   "author": "TArounders",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/18034091/18034091-1725277704829-e927ad8c5bbe1.jpg",
-   "language": "el",
-   "categories": [
-    "Sports",
-    "Basketball"
-   ],
-   "newest": 1796141344000
   },
   {
    "feed": "https://sacredbelt.com/feed/calcio-sbagliato",
@@ -1040,6 +1040,17 @@
    ],
    "shows": [
     {
+     "feed": "https://anchor.fm/s/113a8c960/podcast/rss",
+     "title": "Εγκλήματα που συγκλόνισαν",
+     "author": "Parapolitika.gr",
+     "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46147960/46147960-1781265194815-0569029e09e1a.jpg",
+     "language": "el",
+     "categories": [
+      "True Crime"
+     ],
+     "newest": 1796547600000
+    },
+    {
      "feed": "https://anchor.fm/s/11821127c/podcast/rss",
      "title": "Δική μου η μπάλα",
      "author": "Parapolitika.gr",
@@ -1060,17 +1071,6 @@
       "News"
      ],
      "newest": 1795686121000
-    },
-    {
-     "feed": "https://anchor.fm/s/113a8c960/podcast/rss",
-     "title": "Εγκλήματα που συγκλόνισαν",
-     "author": "Parapolitika.gr",
-     "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46147960/46147960-1781265194815-0569029e09e1a.jpg",
-     "language": "el",
-     "categories": [
-      "True Crime"
-     ],
-     "newest": 1794733200000
     }
    ]
   },
