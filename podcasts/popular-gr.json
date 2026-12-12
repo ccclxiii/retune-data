@@ -1,7 +1,34 @@
 {
  "version": 1,
- "updated": "2026-12-11T20:59:32.931Z",
+ "updated": "2026-12-12T19:45:38.727Z",
  "shows": [
+  {
+   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
+   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
+   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
+   "language": "el",
+   "categories": [
+    "Comedy"
+   ],
+   "newest": 1797077700000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/oDFHCxjS",
+   "title": "Σκληρές αλήθειες",
+   "author": "LIFO PODCASTS, ΑΡΗΣ ΔΗΜΟΚΙΔΗΣ",
+   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/72f2083d-7032-411c-b5f6-85ec08b4e3bd/3000x3000/aris-dimokidis-micropragmata-newphotoavatar2025.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Society",
+    "Culture",
+    "Documentary",
+    "News",
+    "News Commentary",
+    "Leisure"
+   ],
+   "newest": 1797055696000
+  },
   {
    "feed": "https://anchor.fm/s/10946c3dc/podcast/rss",
    "title": "Μάθε Μύθο Κι Άστονε!",
@@ -80,17 +107,6 @@
     "Comedy"
    ],
    "newest": 1796990259000
-  },
-  {
-   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
-   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
-   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
-   "language": "el",
-   "categories": [
-    "Comedy"
-   ],
-   "newest": 1796987746000
   },
   {
    "feed": "https://anchor.fm/s/7eb95540/podcast/rss",
@@ -403,22 +419,6 @@
    "newest": 1796455800000
   },
   {
-   "feed": "https://feeds.simplecast.com/oDFHCxjS",
-   "title": "Σκληρές αλήθειες",
-   "author": "LIFO PODCASTS, ΑΡΗΣ ΔΗΜΟΚΙΔΗΣ",
-   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/72f2083d-7032-411c-b5f6-85ec08b4e3bd/3000x3000/aris-dimokidis-micropragmata-newphotoavatar2025.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Society",
-    "Culture",
-    "Documentary",
-    "News",
-    "News Commentary",
-    "Leisure"
-   ],
-   "newest": 1796428661000
-  },
-  {
    "feed": "https://anchor.fm/s/7231096c/podcast/rss",
    "title": "Ένα (podcast) με απ' όλα, με τον Γιώργο Βαγιάτα.",
    "author": "Vagiatas Giorgos",
@@ -468,6 +468,30 @@
    "newest": 1795323600000
   },
   {
+   "feed": "https://feeds.simplecast.com/r02Ugxuo",
+   "title": "ATHENS VOICE Podcast",
+   "author": "ATHENS VOICE",
+   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Arts",
+    "Music"
+   ],
+   "newest": 1797098400000
+  },
+  {
+   "feed": "https://anchor.fm/s/6c166d4c/podcast/rss",
+   "title": "The All-Arounders",
+   "author": "TArounders",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/18034091/18034091-1725277704829-e927ad8c5bbe1.jpg",
+   "language": "el",
+   "categories": [
+    "Sports",
+    "Basketball"
+   ],
+   "newest": 1797093295000
+  },
+  {
    "feed": "https://rss.buzzsprout.com/1904089.rss",
    "title": "Τα podcasts του Newshub.gr",
    "author": "newshub.gr",
@@ -480,7 +504,56 @@
     "Arts",
     "Books"
    ],
-   "newest": 1797004800000
+   "newest": 1797091200000
+  },
+  {
+   "feed": "https://anchor.fm/s/19ca8b90/podcast/rss",
+   "title": "Παραμυθόφωνο",
+   "author": "Γιώργος Ευγενικός",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/4227044/4227044-1702587520439-1d26c69408c73.jpg",
+   "language": "el",
+   "categories": [
+    "Kids",
+    "Family",
+    "Stories for Kids"
+   ],
+   "newest": 1797077045000
+  },
+  {
+   "feed": "https://anchor.fm/s/10b0cc1bc/podcast/rss",
+   "title": "40+",
+   "author": "Athens Voice podcast",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44703527/8ef2916dacee39ea.jpg",
+   "language": "el",
+   "categories": [
+    "Health",
+    "Fitness"
+   ],
+   "newest": 1797067800000
+  },
+  {
+   "feed": "https://anchor.fm/s/de0c2a40/podcast/rss",
+   "title": "Militaire.gr",
+   "author": "Militaire.gr",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/37153392/37153392-1754720259651-ff4e4b608b5f5.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "News Commentary"
+   ],
+   "newest": 1797063825000
+  },
+  {
+   "feed": "https://feeds.feedburner.com/mpogiopoulos",
+   "title": "Νίκος Μπογιόπουλος",
+   "author": "Νίκος Μπογιόπουλος",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37380521/37380521-1681924821198-90f42f2f4ddf8.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Politics"
+   ],
+   "newest": 1797029639000
   },
   {
    "feed": "https://feeds.transistor.fm/623baa3d-d91e-4bab-bd4b-a9cab93ba51a",
@@ -519,18 +592,6 @@
    "newest": 1796991188000
   },
   {
-   "feed": "https://feeds.simplecast.com/r02Ugxuo",
-   "title": "ATHENS VOICE Podcast",
-   "author": "ATHENS VOICE",
-   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Arts",
-    "Music"
-   ],
-   "newest": 1796981400000
-  },
-  {
    "feed": "https://anchor.fm/s/100880c24/podcast/rss",
    "title": "Μυθιστορίες",
    "author": "christinabravou",
@@ -553,18 +614,6 @@
     "Fitness"
    ],
    "newest": 1796965200000
-  },
-  {
-   "feed": "https://feeds.feedburner.com/mpogiopoulos",
-   "title": "Νίκος Μπογιόπουλος",
-   "author": "Νίκος Μπογιόπουλος",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37380521/37380521-1681924821198-90f42f2f4ddf8.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Politics"
-   ],
-   "newest": 1796942095000
   },
   {
    "feed": "https://feeds.acast.com/public/shows/61ebe716fd33c00012c9abe4",
@@ -680,18 +729,6 @@
    "newest": 1796797211000
   },
   {
-   "feed": "https://anchor.fm/s/6c166d4c/podcast/rss",
-   "title": "The All-Arounders",
-   "author": "TArounders",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/18034091/18034091-1725277704829-e927ad8c5bbe1.jpg",
-   "language": "el",
-   "categories": [
-    "Sports",
-    "Basketball"
-   ],
-   "newest": 1796796000000
-  },
-  {
    "feed": "https://feeds.simplecast.com/csbIsi_A",
    "title": "The Review",
    "author": "LIFO PODCASTS",
@@ -781,30 +818,6 @@
    "newest": 1796576400000
   },
   {
-   "feed": "https://anchor.fm/s/de0c2a40/podcast/rss",
-   "title": "Militaire.gr",
-   "author": "Militaire.gr",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/37153392/37153392-1754720259651-ff4e4b608b5f5.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "News Commentary"
-   ],
-   "newest": 1796487721000
-  },
-  {
-   "feed": "https://anchor.fm/s/10b0cc1bc/podcast/rss",
-   "title": "40+",
-   "author": "Athens Voice podcast",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44703527/8ef2916dacee39ea.jpg",
-   "language": "el",
-   "categories": [
-    "Health",
-    "Fitness"
-   ],
-   "newest": 1796463000000
-  },
-  {
    "feed": "https://anchor.fm/s/1017fbb2c/podcast/rss",
    "title": "Ο κόσμος και η Ελλάδα",
    "author": "ΣΚΑΪ Podcasts | Άρης Πορτοσάλτε",
@@ -880,19 +893,6 @@
     "Basketball"
    ],
    "newest": 1795867295000
-  },
-  {
-   "feed": "https://anchor.fm/s/19ca8b90/podcast/rss",
-   "title": "Παραμυθόφωνο",
-   "author": "Γιώργος Ευγενικός",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/4227044/4227044-1702587520439-1d26c69408c73.jpg",
-   "language": "el",
-   "categories": [
-    "Kids",
-    "Family",
-    "Stories for Kids"
-   ],
-   "newest": 1795842011000
   },
   {
    "feed": "https://anchor.fm/s/7c5d3ec4/podcast/rss",
