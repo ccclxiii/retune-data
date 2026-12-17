@@ -1,7 +1,57 @@
 {
  "version": 1,
- "updated": "2026-12-16T15:27:35.967Z",
+ "updated": "2026-12-17T11:01:31.691Z",
  "shows": [
+  {
+   "feed": "https://rss.buzzsprout.com/2067941.rss",
+   "title": "Nadia Talks Wellness",
+   "author": "Nadia Boule",
+   "image": "https://storage.buzzsprout.com/4v96042qilmfpkta2yrh1arr8478?.jpg",
+   "language": "el",
+   "categories": [
+    "Health",
+    "Fitness",
+    "Education",
+    "Science"
+   ],
+   "newest": 1797501600000
+  },
+  {
+   "feed": "https://anchor.fm/s/feb3f548/podcast/rss",
+   "title": "Άλλο ένα podcast 3.0 - Θωμάς Ζάμπρας",
+   "author": "LIFO PODCASTS, ΘΩΜΑΣ ΖΑΜΠΡΑΣ",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42632066/42632066-1757520805196-676023b7f0ec1.jpg",
+   "language": "el",
+   "categories": [
+    "Comedy"
+   ],
+   "newest": 1797483600000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/2x4Sf1Fu",
+   "title": "ΤΟ ΒΗΜΑ Σήμερα",
+   "author": "Alter Ego Media",
+   "image": "https://image.simplecastcdn.com/images/b4ef00a7-e69a-4e86-9ecf-4672cbd11ef0/f9d9e15a-300a-4f55-8229-a9e0b82f2ffb/3000x3000/to-bhma-shmera-podcast-cover.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "News",
+    "Daily News",
+    "News Commentary",
+    "Politics"
+   ],
+   "newest": 1797476400000
+  },
+  {
+   "feed": "https://anchor.fm/s/f2708404/podcast/rss",
+   "title": "Rainbow Mermaids",
+   "author": "Rainbow Mermaids",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40574601/40574601-1729011654360-06aabfd793d18.jpg",
+   "language": "el",
+   "categories": [
+    "Education"
+   ],
+   "newest": 1797444152000
+  },
   {
    "feed": "https://feeds.simplecast.com/D5s7aCt_",
    "title": "Citizen @ Best 92.6",
@@ -76,20 +126,6 @@
     "History"
    ],
    "newest": 1797393600000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/2x4Sf1Fu",
-   "title": "ΤΟ ΒΗΜΑ Σήμερα",
-   "author": "Alter Ego Media",
-   "image": "https://image.simplecastcdn.com/images/b4ef00a7-e69a-4e86-9ecf-4672cbd11ef0/f9d9e15a-300a-4f55-8229-a9e0b82f2ffb/3000x3000/to-bhma-shmera-podcast-cover.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "News",
-    "Daily News",
-    "News Commentary",
-    "Politics"
-   ],
-   "newest": 1797390000000
   },
   {
    "feed": "https://anchor.fm/s/15c65420/podcast/rss",
@@ -313,20 +349,6 @@
    "newest": 1796907280000
   },
   {
-   "feed": "https://rss.buzzsprout.com/2067941.rss",
-   "title": "Nadia Talks Wellness",
-   "author": "Nadia Boule",
-   "image": "https://storage.buzzsprout.com/4v96042qilmfpkta2yrh1arr8478?.jpg",
-   "language": "el",
-   "categories": [
-    "Health",
-    "Fitness",
-    "Education",
-    "Science"
-   ],
-   "newest": 1796896800000
-  },
-  {
    "feed": "https://feeds.simplecast.com/qPWKehgp",
    "title": "Άγρια Εγκλήματα, με τα μάτια της Άννας Καλλινίκου",
    "author": "pod.gr",
@@ -342,17 +364,6 @@
    "newest": 1796887800000
   },
   {
-   "feed": "https://anchor.fm/s/feb3f548/podcast/rss",
-   "title": "Άλλο ένα podcast 3.0 - Θωμάς Ζάμπρας",
-   "author": "LIFO PODCASTS, ΘΩΜΑΣ ΖΑΜΠΡΑΣ",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42632066/42632066-1757520805196-676023b7f0ec1.jpg",
-   "language": "el",
-   "categories": [
-    "Comedy"
-   ],
-   "newest": 1796878800000
-  },
-  {
    "feed": "https://anchor.fm/s/315a99d0/podcast/rss",
    "title": "True Crime Αλα Ελληνικά",
    "author": "Mirto",
@@ -362,17 +373,6 @@
     "True Crime"
    ],
    "newest": 1796852074000
-  },
-  {
-   "feed": "https://anchor.fm/s/f2708404/podcast/rss",
-   "title": "Rainbow Mermaids",
-   "author": "Rainbow Mermaids",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40574601/40574601-1729011654360-06aabfd793d18.jpg",
-   "language": "el",
-   "categories": [
-    "Education"
-   ],
-   "newest": 1796817466000
   },
   {
    "feed": "https://feeds.simplecast.com/ONrTCD_T",
@@ -468,6 +468,119 @@
    "newest": 1796101200000
   },
   {
+   "feed": "https://anchor.fm/s/1007a113c/podcast/rss",
+   "title": "Στη Χώρα Των Στερεοτύπων",
+   "author": "NEWS 24/7",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42929671/94cf549fa46e4bd0.jpg",
+   "language": "el",
+   "categories": [
+    "Society",
+    "Culture"
+   ],
+   "newest": 1797494400000
+  },
+  {
+   "feed": "https://feeds.acast.com/public/shows/6a2a988285cf45e0eb7d6573",
+   "title": "K Politics",
+   "author": "Kathimerini",
+   "image": "https://assets.pippa.io/shows/6a2a988285cf45e0eb7d6573/1781184432594-2012f289-7a85-4da1-a9b4-0eaf2391b9fd.jpeg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Politics",
+    "Business News",
+    "Daily News"
+   ],
+   "newest": 1797494400000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/r02Ugxuo",
+   "title": "ATHENS VOICE Podcast",
+   "author": "ATHENS VOICE",
+   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Arts",
+    "Music"
+   ],
+   "newest": 1797494400000
+  },
+  {
+   "feed": "https://rss.buzzsprout.com/1942324.rss",
+   "title": "Όλα είναι δρόμος",
+   "author": "Γιώργος Σαββίδης",
+   "image": "https://storage.buzzsprout.com/7fb5be2yqtncq40rpoqn5bq3avci?.jpg",
+   "language": "el",
+   "categories": [
+    "Sports",
+    "Running",
+    "Health",
+    "Fitness"
+   ],
+   "newest": 1797490800000
+  },
+  {
+   "feed": "https://feeds.transistor.fm/terror-404",
+   "title": "Terror 404",
+   "author": "It's My Life Network",
+   "image": "https://img.transistorcdn.com/2a35urTs8DnXZFGNN1jY5y7IzIoLV6Lpbr2rIwmnXG8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9zaG93/LzIyMjk2LzE2MjQ4/ODA0MTMtYXJ0d29y/ay5qcGc.jpg",
+   "language": "el",
+   "categories": [
+    "True Crime",
+    "Comedy"
+   ],
+   "newest": 1797483300000
+  },
+  {
+   "feed": "https://feed.podbean.com/miastigmiparafrosinis/feed.xml",
+   "title": "Μια στιγμή παραφροσύνης",
+   "author": "Christos Sotirakopoulos",
+   "image": "https://pbcdn1.podbean.com/imglogo/image-logo/19197671/Mia_Stigmi_Parafrosinis_Cover_7giiv.jpg",
+   "language": "el",
+   "categories": [
+    "Sports"
+   ],
+   "newest": 1797467400000
+  },
+  {
+   "feed": "https://anchor.fm/s/6c166d4c/podcast/rss",
+   "title": "The All-Arounders",
+   "author": "TArounders",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/18034091/18034091-1725277704829-e927ad8c5bbe1.jpg",
+   "language": "el",
+   "categories": [
+    "Sports",
+    "Basketball"
+   ],
+   "newest": 1797463511000
+  },
+  {
+   "feed": "https://rss.buzzsprout.com/1904089.rss",
+   "title": "Τα podcasts του Newshub.gr",
+   "author": "newshub.gr",
+   "image": "https://storage.buzzsprout.com/6vo3z3zxg28ja1bbft2ykfa1kwf4?.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "News Commentary",
+    "Science",
+    "History"
+   ],
+   "newest": 1797458400000
+  },
+  {
+   "feed": "https://feeds.feedburner.com/mpogiopoulos",
+   "title": "Νίκος Μπογιόπουλος",
+   "author": "Νίκος Μπογιόπουλος",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37380521/37380521-1681924821198-90f42f2f4ddf8.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Politics"
+   ],
+   "newest": 1797456237000
+  },
+  {
    "feed": "https://feeds.transistor.fm/623baa3d-d91e-4bab-bd4b-a9cab93ba51a",
    "title": "Η Φάρμα των Ζώων",
    "author": "ThePressProject",
@@ -504,32 +617,6 @@
    "newest": 1797397200000
   },
   {
-   "feed": "https://feeds.feedburner.com/mpogiopoulos",
-   "title": "Νίκος Μπογιόπουλος",
-   "author": "Νίκος Μπογιόπουλος",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/37380521/37380521-1681924821198-90f42f2f4ddf8.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Politics"
-   ],
-   "newest": 1797375707000
-  },
-  {
-   "feed": "https://rss.buzzsprout.com/1904089.rss",
-   "title": "Τα podcasts του Newshub.gr",
-   "author": "newshub.gr",
-   "image": "https://storage.buzzsprout.com/6vo3z3zxg28ja1bbft2ykfa1kwf4?.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "News Commentary",
-    "Science",
-    "History"
-   ],
-   "newest": 1797354000000
-  },
-  {
    "feed": "https://anchor.fm/s/7c5d3ec4/podcast/rss",
    "title": "The Ψ Podcast",
    "author": "Dr Theodoros Papagathonikou, PhD",
@@ -541,18 +628,6 @@
     "Mental Health"
    ],
    "newest": 1797346722000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/r02Ugxuo",
-   "title": "ATHENS VOICE Podcast",
-   "author": "ATHENS VOICE",
-   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Arts",
-    "Music"
-   ],
-   "newest": 1797341290000
   },
   {
    "feed": "https://anchor.fm/s/1017fbb2c/podcast/rss",
@@ -640,18 +715,6 @@
     "Books"
    ],
    "newest": 1797240314000
-  },
-  {
-   "feed": "https://anchor.fm/s/6c166d4c/podcast/rss",
-   "title": "The All-Arounders",
-   "author": "TArounders",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/18034091/18034091-1725277704829-e927ad8c5bbe1.jpg",
-   "language": "el",
-   "categories": [
-    "Sports",
-    "Basketball"
-   ],
-   "newest": 1797239524000
   },
   {
    "feed": "https://anchor.fm/s/100880c24/podcast/rss",
@@ -762,69 +825,6 @@
     "Culture"
    ],
    "newest": 1796991188000
-  },
-  {
-   "feed": "https://anchor.fm/s/1007a113c/podcast/rss",
-   "title": "Στη Χώρα Των Στερεοτύπων",
-   "author": "NEWS 24/7",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42929671/94cf549fa46e4bd0.jpg",
-   "language": "el",
-   "categories": [
-    "Society",
-    "Culture"
-   ],
-   "newest": 1796889600000
-  },
-  {
-   "feed": "https://rss.buzzsprout.com/1942324.rss",
-   "title": "Όλα είναι δρόμος",
-   "author": "Γιώργος Σαββίδης",
-   "image": "https://storage.buzzsprout.com/7fb5be2yqtncq40rpoqn5bq3avci?.jpg",
-   "language": "el",
-   "categories": [
-    "Sports",
-    "Running",
-    "Health",
-    "Fitness"
-   ],
-   "newest": 1796886000000
-  },
-  {
-   "feed": "https://feeds.transistor.fm/terror-404",
-   "title": "Terror 404",
-   "author": "It's My Life Network",
-   "image": "https://img.transistorcdn.com/2a35urTs8DnXZFGNN1jY5y7IzIoLV6Lpbr2rIwmnXG8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9zaG93/LzIyMjk2LzE2MjQ4/ODA0MTMtYXJ0d29y/ay5qcGc.jpg",
-   "language": "el",
-   "categories": [
-    "True Crime",
-    "Comedy"
-   ],
-   "newest": 1796878500000
-  },
-  {
-   "feed": "https://feed.podbean.com/miastigmiparafrosinis/feed.xml",
-   "title": "Μια στιγμή παραφροσύνης",
-   "author": "Christos Sotirakopoulos",
-   "image": "https://pbcdn1.podbean.com/imglogo/image-logo/19197671/Mia_Stigmi_Parafrosinis_Cover_7giiv.jpg",
-   "language": "el",
-   "categories": [
-    "Sports"
-   ],
-   "newest": 1796862600000
-  },
-  {
-   "feed": "https://feeds.acast.com/public/shows/6a2a988285cf45e0eb7d6573",
-   "title": "K Politics",
-   "author": "Kathimerini",
-   "image": "https://assets.pippa.io/shows/6a2a988285cf45e0eb7d6573/1781184432594-2012f289-7a85-4da1-a9b4-0eaf2391b9fd.jpeg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Politics",
-    "Business News",
-    "Daily News"
-   ],
-   "newest": 1796828400000
   },
   {
    "feed": "https://feeds.simplecast.com/csbIsi_A",
