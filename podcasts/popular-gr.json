@@ -1,7 +1,134 @@
 {
  "version": 1,
- "updated": "2026-12-18T10:37:24.834Z",
+ "updated": "2026-12-19T10:07:04.553Z",
  "shows": [
+  {
+   "feed": "https://feeds.simplecast.com/i9yQ_6Og",
+   "title": "Archaeostoryteller, με τον Θόδωρο Παπακώστα",
+   "author": "pod.gr",
+   "image": "https://image.simplecastcdn.com/images/a3834ee2-3ca0-469c-95c7-d1bcdeaa75d5/9e30538b-045a-412e-b92f-b572d2581d8e/3000x3000/archaeostoryteller-2-1.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "History",
+    "Society",
+    "Culture",
+    "Places",
+    "Travel",
+    "Science",
+    "Social Sciences"
+   ],
+   "newest": 1797665400000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/eo3VNYyS",
+   "title": "Κάθε γωνία μια ιστορία, με την Ελένη Λετώνη",
+   "author": "pod.gr",
+   "image": "https://image.simplecastcdn.com/images/a3834ee2-3ca0-469c-95c7-d1bcdeaa75d5/2fe4181b-6a6a-4222-ac4a-8b008d55db8b/3000x3000/ekswfyllo-kathe-gwnia-mia-istoria.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "History",
+    "Education",
+    "Courses",
+    "News",
+    "Politics"
+   ],
+   "newest": 1797665400000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/oDFHCxjS",
+   "title": "Σκληρές αλήθειες",
+   "author": "LIFO PODCASTS, ΑΡΗΣ ΔΗΜΟΚΙΔΗΣ",
+   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/72f2083d-7032-411c-b5f6-85ec08b4e3bd/3000x3000/aris-dimokidis-micropragmata-newphotoavatar2025.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Society",
+    "Culture",
+    "Documentary",
+    "News",
+    "News Commentary",
+    "Leisure"
+   ],
+   "newest": 1797652217000
+  },
+  {
+   "feed": "https://feeds.libsyn.com/469428/rss",
+   "title": "Η Εφημερίδα των Συντακτών",
+   "author": "efsyn.gr",
+   "image": "https://static.libsyn.com/p/assets/0/0/4/1/00417316b13a588aa04421dee9605cbd/_Podcasts_2.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Arts"
+   ],
+   "newest": 1797613331000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/MHPm_z9Y",
+   "title": "Been There, Done That",
+   "author": "ΜΙΝΑ ΜΠΙΡΑΚΟΥ",
+   "image": "https://image.simplecastcdn.com/images/6333f246-7014-47e9-9a88-d4b6af5b944a/225e307a-3d1b-417e-8c8f-88e915a8a922/3000x3000/beentheredonethat-preview-cover.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Society",
+    "Culture",
+    "Personal Journals",
+    "Arts",
+    "News",
+    "News Commentary"
+   ],
+   "newest": 1797607287000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/D5s7aCt_",
+   "title": "Citizen @ Best 92.6",
+   "author": "Κώστας Γιαννακίδης",
+   "image": "https://image.simplecastcdn.com/images/02346a47-6aac-446c-9cc1-0f2100ca74b0/82797b32-c455-4543-821f-e0312b7af6ae/3000x3000/thumbnail.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Society",
+    "Culture",
+    "Relationships",
+    "Comedy",
+    "Stand-up",
+    "Music"
+   ],
+   "newest": 1797603362000
+  },
+  {
+   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
+   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
+   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
+   "language": "el",
+   "categories": [
+    "Comedy"
+   ],
+   "newest": 1797600857000
+  },
+  {
+   "feed": "https://anchor.fm/s/b607dbac/podcast/rss",
+   "title": "Θα Σας Ειδοποιήσουμε",
+   "author": "Κωνσταντίνος Κίντζιος - Σπύρος Ανδριανός",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/30439683/30439683-1728028922942-80059043147b6.jpg",
+   "language": "el",
+   "categories": [
+    "Business"
+   ],
+   "newest": 1797598800000
+  },
+  {
+   "feed": "https://feeds.acast.com/public/shows/5fa410322d9ce143ce36bfd7",
+   "title": "Ellinofreneia Official",
+   "author": "Digital Minds",
+   "image": "https://assets.pippa.io/shows/5fa410322d9ce143ce36bfd7/1612862979296-20f56c095f7db7830f47ab43ddaeefb8.jpeg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Politics",
+    "Comedy"
+   ],
+   "newest": 1797595234000
+  },
   {
    "feed": "https://anchor.fm/s/7eb95540/podcast/rss",
    "title": "Ράδιο 98.4",
@@ -69,17 +196,6 @@
    "newest": 1797549593000
   },
   {
-   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
-   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
-   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
-   "language": "el",
-   "categories": [
-    "Comedy"
-   ],
-   "newest": 1797515199000
-  },
-  {
    "feed": "https://anchor.fm/s/100a5a1f8/podcast/rss",
    "title": "ΑΥΤΟΙ 3-0",
    "author": "OneMan | Ρεπαπή - Μπιράκου - Γιαννόπουλος",
@@ -92,22 +208,6 @@
    "newest": 1797515163000
   },
   {
-   "feed": "https://feeds.simplecast.com/D5s7aCt_",
-   "title": "Citizen @ Best 92.6",
-   "author": "Κώστας Γιαννακίδης",
-   "image": "https://image.simplecastcdn.com/images/02346a47-6aac-446c-9cc1-0f2100ca74b0/82797b32-c455-4543-821f-e0312b7af6ae/3000x3000/thumbnail.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Society",
-    "Culture",
-    "Relationships",
-    "Comedy",
-    "Stand-up",
-    "Music"
-   ],
-   "newest": 1797513008000
-  },
-  {
    "feed": "https://sacredbelt.com/feed/koinonika-anetoimos",
    "title": "Κοινωνικά Ανέτοιμος",
    "author": "Μάκης Παπασημακόπουλος",
@@ -118,19 +218,6 @@
     "Improv"
    ],
    "newest": 1797512400000
-  },
-  {
-   "feed": "https://feeds.acast.com/public/shows/5fa410322d9ce143ce36bfd7",
-   "title": "Ellinofreneia Official",
-   "author": "Digital Minds",
-   "image": "https://assets.pippa.io/shows/5fa410322d9ce143ce36bfd7/1612862979296-20f56c095f7db7830f47ab43ddaeefb8.jpeg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Politics",
-    "Comedy"
-   ],
-   "newest": 1797509750000
   },
   {
    "feed": "https://rss.buzzsprout.com/2067941.rss",
@@ -218,29 +305,6 @@
    "newest": 1797334388000
   },
   {
-   "feed": "https://feeds.libsyn.com/469428/rss",
-   "title": "Η Εφημερίδα των Συντακτών",
-   "author": "efsyn.gr",
-   "image": "https://static.libsyn.com/p/assets/0/0/4/1/00417316b13a588aa04421dee9605cbd/_Podcasts_2.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Arts"
-   ],
-   "newest": 1797331611000
-  },
-  {
-   "feed": "https://anchor.fm/s/b607dbac/podcast/rss",
-   "title": "Θα Σας Ειδοποιήσουμε",
-   "author": "Κωνσταντίνος Κίντζιος - Σπύρος Ανδριανός",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/30439683/30439683-1728028922942-80059043147b6.jpg",
-   "language": "el",
-   "categories": [
-    "Business"
-   ],
-   "newest": 1797253200000
-  },
-  {
    "feed": "https://feeds.simplecast.com/9PdxBfXu",
    "title": "Ιστορία μιας πόλης",
    "author": "LIFO PODCASTS",
@@ -292,22 +356,6 @@
    "newest": 1797138000000
   },
   {
-   "feed": "https://feeds.simplecast.com/oDFHCxjS",
-   "title": "Σκληρές αλήθειες",
-   "author": "LIFO PODCASTS, ΑΡΗΣ ΔΗΜΟΚΙΔΗΣ",
-   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/72f2083d-7032-411c-b5f6-85ec08b4e3bd/3000x3000/aris-dimokidis-micropragmata-newphotoavatar2025.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Society",
-    "Culture",
-    "Documentary",
-    "News",
-    "News Commentary",
-    "Leisure"
-   ],
-   "newest": 1797055696000
-  },
-  {
    "feed": "https://anchor.fm/s/10946c3dc/podcast/rss",
    "title": "Μάθε Μύθο Κι Άστονε!",
    "author": "Κωνσταντίνος Λουκόπουλος - The Mythologist",
@@ -317,22 +365,6 @@
     "Education"
    ],
    "newest": 1797013540000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/MHPm_z9Y",
-   "title": "Been There, Done That",
-   "author": "ΜΙΝΑ ΜΠΙΡΑΚΟΥ",
-   "image": "https://image.simplecastcdn.com/images/6333f246-7014-47e9-9a88-d4b6af5b944a/225e307a-3d1b-417e-8c8f-88e915a8a922/3000x3000/beentheredonethat-preview-cover.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Society",
-    "Culture",
-    "Personal Journals",
-    "Arts",
-    "News",
-    "News Commentary"
-   ],
-   "newest": 1797000245000
   },
   {
    "feed": "https://feeds.simplecast.com/ineWX9zP",
@@ -413,38 +445,6 @@
    "newest": 1796617800000
   },
   {
-   "feed": "https://feeds.simplecast.com/i9yQ_6Og",
-   "title": "Archaeostoryteller, με τον Θόδωρο Παπακώστα",
-   "author": "pod.gr",
-   "image": "https://image.simplecastcdn.com/images/a3834ee2-3ca0-469c-95c7-d1bcdeaa75d5/9e30538b-045a-412e-b92f-b572d2581d8e/3000x3000/archaeostoryteller-2-1.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "History",
-    "Society",
-    "Culture",
-    "Places",
-    "Travel",
-    "Science",
-    "Social Sciences"
-   ],
-   "newest": 1796455800000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/eo3VNYyS",
-   "title": "Κάθε γωνία μια ιστορία, με την Ελένη Λετώνη",
-   "author": "pod.gr",
-   "image": "https://image.simplecastcdn.com/images/a3834ee2-3ca0-469c-95c7-d1bcdeaa75d5/2fe4181b-6a6a-4222-ac4a-8b008d55db8b/3000x3000/ekswfyllo-kathe-gwnia-mia-istoria.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "History",
-    "Education",
-    "Courses",
-    "News",
-    "Politics"
-   ],
-   "newest": 1796455800000
-  },
-  {
    "feed": "https://anchor.fm/s/7231096c/podcast/rss",
    "title": "Ένα (podcast) με απ' όλα, με τον Γιώργο Βαγιάτα.",
    "author": "Vagiatas Giorgos",
@@ -468,16 +468,29 @@
    "newest": 1796101200000
   },
   {
-   "feed": "https://anchor.fm/s/10084d964/podcast/rss",
-   "title": "Ψυχή και Σώμα",
-   "author": "LiFO Podcasts",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42936737/42936737-1738074432411-842e7a7e8aece.jpg",
+   "feed": "https://feeds.transistor.fm/623baa3d-d91e-4bab-bd4b-a9cab93ba51a",
+   "title": "Η Φάρμα των Ζώων",
+   "author": "ThePressProject",
+   "image": "https://img.transistorcdn.com/4BkcWBMCTzh7vbuZ-Xusq0HiU92xoitUSatRsK0O5U8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iNjQ4/NjQ1MGY2MjUzZWNj/ZmFjYzNlNzAxNWFm/OWExZC5wbmc.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Politics",
+    "News Commentary"
+   ],
+   "newest": 1797672817000
+  },
+  {
+   "feed": "https://anchor.fm/s/10b0cc1bc/podcast/rss",
+   "title": "40+",
+   "author": "Athens Voice podcast",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44703527/8ef2916dacee39ea.jpg",
    "language": "el",
    "categories": [
     "Health",
     "Fitness"
    ],
-   "newest": 1797588786000
+   "newest": 1797672600000
   },
   {
    "feed": "https://feeds.simplecast.com/r02Ugxuo",
@@ -489,7 +502,44 @@
     "Arts",
     "Music"
    ],
-   "newest": 1797586200000
+   "newest": 1797672600000
+  },
+  {
+   "feed": "https://rss.buzzsprout.com/1904089.rss",
+   "title": "Τα podcasts του Newshub.gr",
+   "author": "newshub.gr",
+   "image": "https://storage.buzzsprout.com/6vo3z3zxg28ja1bbft2ykfa1kwf4?.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "News Commentary",
+    "Science",
+    "History"
+   ],
+   "newest": 1797616800000
+  },
+  {
+   "feed": "https://anchor.fm/s/10c542a88/podcast/rss",
+   "title": "POP για τις Δύσκολες Ώρες",
+   "author": "OneMan | Θοδωρής Δημητρόπουλος - Ιωσηφίνα Γριβέα",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44918098/ee7c7f24ed7b9c5a.jpg",
+   "language": "el",
+   "categories": [
+    "Arts"
+   ],
+   "newest": 1797593306000
+  },
+  {
+   "feed": "https://anchor.fm/s/10084d964/podcast/rss",
+   "title": "Ψυχή και Σώμα",
+   "author": "LiFO Podcasts",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42936737/42936737-1738074432411-842e7a7e8aece.jpg",
+   "language": "el",
+   "categories": [
+    "Health",
+    "Fitness"
+   ],
+   "newest": 1797588786000
   },
   {
    "feed": "https://feeds.simplecast.com/qX1hSwFW",
@@ -520,6 +570,20 @@
    "newest": 1797577200000
   },
   {
+   "feed": "https://feeds.captivate.fm/theatromeangeligeorgia/",
+   "title": "Θέατρο με Αγγελή Γεωργία, ραδιοφωνικά θεατρικά έργα",
+   "author": "Γεωργια Αγγελή",
+   "image": "https://artwork.captivate.fm/74fdead8-0f21-4023-83fc-099ca3821c21/UOSrUk0fv8TvnDrYQswMtzRK.jpg",
+   "language": "en",
+   "categories": [
+    "Arts",
+    "Fiction",
+    "Drama",
+    "Comedy Fiction"
+   ],
+   "newest": 1797577200000
+  },
+  {
    "feed": "https://feeds.feedburner.com/mpogiopoulos",
    "title": "Νίκος Μπογιόπουλος",
    "author": "Νίκος Μπογιόπουλος",
@@ -530,19 +594,6 @@
     "Politics"
    ],
    "newest": 1797557878000
-  },
-  {
-   "feed": "https://feeds.transistor.fm/623baa3d-d91e-4bab-bd4b-a9cab93ba51a",
-   "title": "Η Φάρμα των Ζώων",
-   "author": "ThePressProject",
-   "image": "https://img.transistorcdn.com/4BkcWBMCTzh7vbuZ-Xusq0HiU92xoitUSatRsK0O5U8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iNjQ4/NjQ1MGY2MjUzZWNj/ZmFjYzNlNzAxNWFm/OWExZC5wbmc.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Politics",
-    "News Commentary"
-   ],
-   "newest": 1797522772000
   },
   {
    "feed": "https://feeds.acast.com/public/shows/61ebe716fd33c00012c9abe4",
@@ -647,20 +698,6 @@
    "newest": 1797463511000
   },
   {
-   "feed": "https://rss.buzzsprout.com/1904089.rss",
-   "title": "Τα podcasts του Newshub.gr",
-   "author": "newshub.gr",
-   "image": "https://storage.buzzsprout.com/6vo3z3zxg28ja1bbft2ykfa1kwf4?.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "News Commentary",
-    "Science",
-    "History"
-   ],
-   "newest": 1797458400000
-  },
-  {
    "feed": "https://feeds.simplecast.com/YHMGXfHj",
    "title": "Το Podcast του Οδυσσέα Ιωάννου",
    "author": "NEWS24/7 | Οδυσσέας Ιωάννου",
@@ -745,20 +782,6 @@
    "newest": 1797240314000
   },
   {
-   "feed": "https://feeds.captivate.fm/theatromeangeligeorgia/",
-   "title": "Θέατρο με Αγγελή Γεωργία, ραδιοφωνικά θεατρικά έργα",
-   "author": "Γεωργια Αγγελή",
-   "image": "https://artwork.captivate.fm/74fdead8-0f21-4023-83fc-099ca3821c21/UOSrUk0fv8TvnDrYQswMtzRK.jpg",
-   "language": "en",
-   "categories": [
-    "Arts",
-    "Fiction",
-    "Drama",
-    "Comedy Fiction"
-   ],
-   "newest": 1797231600000
-  },
-  {
    "feed": "https://anchor.fm/s/1091a6ea4/podcast/rss",
    "title": "ΜΑΡΜΕΛΑΔΑ ΦΡΑΟΥΛΑ",
    "author": "ΜΑΡΜΕΛΑΔΑ ΦΡΑΟΥΛΑ",
@@ -796,18 +819,6 @@
    "newest": 1797077045000
   },
   {
-   "feed": "https://anchor.fm/s/10b0cc1bc/podcast/rss",
-   "title": "40+",
-   "author": "Athens Voice podcast",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44703527/8ef2916dacee39ea.jpg",
-   "language": "el",
-   "categories": [
-    "Health",
-    "Fitness"
-   ],
-   "newest": 1797067800000
-  },
-  {
    "feed": "https://anchor.fm/s/de0c2a40/podcast/rss",
    "title": "Militaire.gr",
    "author": "Militaire.gr",
@@ -818,17 +829,6 @@
     "News Commentary"
    ],
    "newest": 1797063825000
-  },
-  {
-   "feed": "https://anchor.fm/s/10c542a88/podcast/rss",
-   "title": "POP για τις Δύσκολες Ώρες",
-   "author": "OneMan | Θοδωρής Δημητρόπουλος - Ιωσηφίνα Γριβέα",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44918098/ee7c7f24ed7b9c5a.jpg",
-   "language": "el",
-   "categories": [
-    "Arts"
-   ],
-   "newest": 1796994000000
   },
   {
    "feed": "https://anchor.fm/s/f7e7f7c8/podcast/rss",
@@ -1095,7 +1095,7 @@
       "Stand-up",
       "Music"
      ],
-     "newest": 1797513008000
+     "newest": 1797603362000
     }
    ]
   },
@@ -1141,7 +1141,7 @@
      "categories": [
       "Music"
      ],
-     "newest": 1797585708000
+     "newest": 1797591439000
     }
    ]
   }
