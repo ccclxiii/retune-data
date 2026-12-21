@@ -1,7 +1,107 @@
 {
  "version": 1,
- "updated": "2026-12-20T10:13:30.388Z",
+ "updated": "2026-12-21T11:56:10.209Z",
  "shows": [
+  {
+   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
+   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
+   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
+   "language": "el",
+   "categories": [
+    "Comedy"
+   ],
+   "newest": 1797853070000
+  },
+  {
+   "feed": "https://anchor.fm/s/7eb95540/podcast/rss",
+   "title": "Ράδιο 98.4",
+   "author": "Ράδιο 98.4",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/21160752/21160752-1728294434194-4729c808388ee.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "News Commentary"
+   ],
+   "newest": 1797848620000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/eo3VNYyS",
+   "title": "Κάθε γωνία μια ιστορία, με την Ελένη Λετώνη",
+   "author": "pod.gr",
+   "image": "https://image.simplecastcdn.com/images/a3834ee2-3ca0-469c-95c7-d1bcdeaa75d5/2fe4181b-6a6a-4222-ac4a-8b008d55db8b/3000x3000/ekswfyllo-kathe-gwnia-mia-istoria.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "History",
+    "Education",
+    "Courses",
+    "News",
+    "Politics"
+   ],
+   "newest": 1797844767000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/9PdxBfXu",
+   "title": "Ιστορία μιας πόλης",
+   "author": "LIFO PODCASTS",
+   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/8d8ff75f-e58e-48c7-9dd9-13d9ab91c81b/3000x3000/lifo-pods-istoria-avatar-new-2.jpg?aid=rss_feed",
+   "language": "en",
+   "categories": [
+    "History",
+    "Society",
+    "Culture",
+    "Documentary"
+   ],
+   "newest": 1797829200000
+  },
+  {
+   "feed": "https://anchor.fm/s/115152eec/podcast/rss",
+   "title": "Μέχρι Θανάτου",
+   "author": "Athina Samara",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46386771/58366a160e46a3a2.jpg",
+   "language": "el",
+   "categories": [
+    "True Crime"
+   ],
+   "newest": 1797827400000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/2x4Sf1Fu",
+   "title": "ΤΟ ΒΗΜΑ Σήμερα",
+   "author": "Alter Ego Media",
+   "image": "https://image.simplecastcdn.com/images/b4ef00a7-e69a-4e86-9ecf-4672cbd11ef0/f9d9e15a-300a-4f55-8229-a9e0b82f2ffb/3000x3000/to-bhma-shmera-podcast-cover.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "News",
+    "Daily News",
+    "News Commentary",
+    "Politics"
+   ],
+   "newest": 1797822000000
+  },
+  {
+   "feed": "https://podcast.moviementa.com/@infowar/feed.xml",
+   "title": "INFOWAR",
+   "author": "Aris Chatzistefanou",
+   "image": "https://podcast.moviementa.com/media/podcasts/infowar/cover_feed.jpg",
+   "language": "el",
+   "categories": [
+    "News"
+   ],
+   "newest": 1797778974000
+  },
+  {
+   "feed": "https://anchor.fm/s/1fab1610/podcast/rss",
+   "title": "Shot Clock Podcast",
+   "author": "Shot Clock",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/5213060/5213060-1604508154601-0dae624ad56e7.jpg",
+   "language": "el",
+   "categories": [
+    "Sports",
+    "Basketball"
+   ],
+   "newest": 1797773665000
+  },
   {
    "feed": "https://anchor.fm/s/117ed70e8/podcast/rss",
    "title": "Explainer",
@@ -38,29 +138,6 @@
    "newest": 1797697602000
   },
   {
-   "feed": "https://anchor.fm/s/1fab1610/podcast/rss",
-   "title": "Shot Clock Podcast",
-   "author": "Shot Clock",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/5213060/5213060-1604508154601-0dae624ad56e7.jpg",
-   "language": "el",
-   "categories": [
-    "Sports",
-    "Basketball"
-   ],
-   "newest": 1797686032000
-  },
-  {
-   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
-   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
-   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
-   "language": "el",
-   "categories": [
-    "Comedy"
-   ],
-   "newest": 1797683400000
-  },
-  {
    "feed": "https://feeds.simplecast.com/i9yQ_6Og",
    "title": "Archaeostoryteller, με τον Θόδωρο Παπακώστα",
    "author": "pod.gr",
@@ -74,21 +151,6 @@
     "Travel",
     "Science",
     "Social Sciences"
-   ],
-   "newest": 1797665400000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/eo3VNYyS",
-   "title": "Κάθε γωνία μια ιστορία, με την Ελένη Λετώνη",
-   "author": "pod.gr",
-   "image": "https://image.simplecastcdn.com/images/a3834ee2-3ca0-469c-95c7-d1bcdeaa75d5/2fe4181b-6a6a-4222-ac4a-8b008d55db8b/3000x3000/ekswfyllo-kathe-gwnia-mia-istoria.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "History",
-    "Education",
-    "Courses",
-    "News",
-    "Politics"
    ],
    "newest": 1797665400000
   },
@@ -165,18 +227,6 @@
    "newest": 1797595234000
   },
   {
-   "feed": "https://anchor.fm/s/7eb95540/podcast/rss",
-   "title": "Ράδιο 98.4",
-   "author": "Ράδιο 98.4",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/21160752/21160752-1728294434194-4729c808388ee.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "News Commentary"
-   ],
-   "newest": 1797588047000
-  },
-  {
    "feed": "https://feeds.simplecast.com/u14O25aF",
    "title": "Ζοσιμάρ",
    "author": "SPORT24 | Θέμης Καίσαρης",
@@ -190,20 +240,6 @@
     "Sports News"
    ],
    "newest": 1797580800000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/2x4Sf1Fu",
-   "title": "ΤΟ ΒΗΜΑ Σήμερα",
-   "author": "Alter Ego Media",
-   "image": "https://image.simplecastcdn.com/images/b4ef00a7-e69a-4e86-9ecf-4672cbd11ef0/f9d9e15a-300a-4f55-8229-a9e0b82f2ffb/3000x3000/to-bhma-shmera-podcast-cover.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "News",
-    "Daily News",
-    "News Commentary",
-    "Politics"
-   ],
-   "newest": 1797562800000
   },
   {
    "feed": "https://anchor.fm/s/f214213c/podcast/rss",
@@ -316,31 +352,6 @@
    "newest": 1797334388000
   },
   {
-   "feed": "https://feeds.simplecast.com/9PdxBfXu",
-   "title": "Ιστορία μιας πόλης",
-   "author": "LIFO PODCASTS",
-   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/8d8ff75f-e58e-48c7-9dd9-13d9ab91c81b/3000x3000/lifo-pods-istoria-avatar-new-2.jpg?aid=rss_feed",
-   "language": "en",
-   "categories": [
-    "History",
-    "Society",
-    "Culture",
-    "Documentary"
-   ],
-   "newest": 1797224400000
-  },
-  {
-   "feed": "https://podcast.moviementa.com/@infowar/feed.xml",
-   "title": "INFOWAR",
-   "author": "Aris Chatzistefanou",
-   "image": "https://podcast.moviementa.com/media/podcasts/infowar/cover_feed.jpg",
-   "language": "el",
-   "categories": [
-    "News"
-   ],
-   "newest": 1797171949000
-  },
-  {
    "feed": "https://feeds.simplecast.com/nr4NPOXG",
    "title": "ΤΟ ΒΗΜΑ στην Ιστορία",
    "author": "Alter Ego Media",
@@ -434,17 +445,6 @@
    "newest": 1796662964000
   },
   {
-   "feed": "https://anchor.fm/s/115152eec/podcast/rss",
-   "title": "Μέχρι Θανάτου",
-   "author": "Athina Samara",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46386771/58366a160e46a3a2.jpg",
-   "language": "el",
-   "categories": [
-    "True Crime"
-   ],
-   "newest": 1796617800000
-  },
-  {
    "feed": "https://anchor.fm/s/7231096c/podcast/rss",
    "title": "Ένα (podcast) με απ' όλα, με τον Γιώργο Βαγιάτα.",
    "author": "Vagiatas Giorgos",
@@ -479,7 +479,42 @@
     "Science",
     "History"
    ],
-   "newest": 1797753600000
+   "newest": 1797793200000
+  },
+  {
+   "feed": "https://anchor.fm/s/10b0cb53c/podcast/rss",
+   "title": "Criminal minds - Μιμή Φιλιππίδη",
+   "author": "Athens Voice",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44703495/984a995c9f570f49.jpg",
+   "language": "el",
+   "categories": [
+    "True Crime"
+   ],
+   "newest": 1797786000000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/r02Ugxuo",
+   "title": "ATHENS VOICE Podcast",
+   "author": "ATHENS VOICE",
+   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Arts",
+    "Music"
+   ],
+   "newest": 1797786000000
+  },
+  {
+   "feed": "https://anchor.fm/s/6c166d4c/podcast/rss",
+   "title": "The All-Arounders",
+   "author": "TArounders",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/18034091/18034091-1725277704829-e927ad8c5bbe1.jpg",
+   "language": "el",
+   "categories": [
+    "Sports",
+    "Basketball"
+   ],
+   "newest": 1797771641000
   },
   {
    "feed": "https://anchor.fm/s/100880c24/podcast/rss",
@@ -492,18 +527,6 @@
     "Books"
    ],
    "newest": 1797710664000
-  },
-  {
-   "feed": "https://anchor.fm/s/6c166d4c/podcast/rss",
-   "title": "The All-Arounders",
-   "author": "TArounders",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/18034091/18034091-1725277704829-e927ad8c5bbe1.jpg",
-   "language": "el",
-   "categories": [
-    "Sports",
-    "Basketball"
-   ],
-   "newest": 1797691464000
   },
   {
    "feed": "https://feeds.transistor.fm/623baa3d-d91e-4bab-bd4b-a9cab93ba51a",
@@ -527,18 +550,6 @@
    "categories": [
     "Health",
     "Fitness"
-   ],
-   "newest": 1797672600000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/r02Ugxuo",
-   "title": "ATHENS VOICE Podcast",
-   "author": "ATHENS VOICE",
-   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Arts",
-    "Music"
    ],
    "newest": 1797672600000
   },
@@ -886,17 +897,6 @@
    "newest": 1796706000000
   },
   {
-   "feed": "https://anchor.fm/s/10b0cb53c/podcast/rss",
-   "title": "Criminal minds - Μιμή Φιλιππίδη",
-   "author": "Athens Voice",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44703495/984a995c9f570f49.jpg",
-   "language": "el",
-   "categories": [
-    "True Crime"
-   ],
-   "newest": 1796576400000
-  },
-  {
    "feed": "https://sacredbelt.com/feed/kati-na-kaiei",
    "title": "ΚΑΤΙ ΝΑ ΚΑΙΕΙ",
    "author": "Ελίνα Δημητριάδη, Γεωργία Φέκου",
@@ -1119,7 +1119,7 @@
       "News",
       "News Commentary"
      ],
-     "newest": 1797588047000
+     "newest": 1797848620000
     }
    ]
   },
@@ -1141,7 +1141,7 @@
      "categories": [
       "Music"
      ],
-     "newest": 1797591439000
+     "newest": 1797851395000
     }
    ]
   }
