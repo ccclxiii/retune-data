@@ -1,7 +1,47 @@
 {
  "version": 1,
- "updated": "2026-12-25T11:36:49.068Z",
+ "updated": "2026-12-26T11:02:52.289Z",
  "shows": [
+  {
+   "feed": "https://feeds.simplecast.com/oDFHCxjS",
+   "title": "Σκληρές αλήθειες",
+   "author": "LIFO PODCASTS, ΑΡΗΣ ΔΗΜΟΚΙΔΗΣ",
+   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/72f2083d-7032-411c-b5f6-85ec08b4e3bd/3000x3000/aris-dimokidis-micropragmata-newphotoavatar2025.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Society",
+    "Culture",
+    "Documentary",
+    "News",
+    "News Commentary",
+    "Leisure"
+   ],
+   "newest": 1798251758000
+  },
+  {
+   "feed": "https://anchor.fm/s/1fab1610/podcast/rss",
+   "title": "Shot Clock Podcast",
+   "author": "Shot Clock",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/5213060/5213060-1604508154601-0dae624ad56e7.jpg",
+   "language": "el",
+   "categories": [
+    "Sports",
+    "Basketball"
+   ],
+   "newest": 1798212873000
+  },
+  {
+   "feed": "https://feeds.libsyn.com/469428/rss",
+   "title": "Η Εφημερίδα των Συντακτών",
+   "author": "efsyn.gr",
+   "image": "https://static.libsyn.com/p/assets/0/0/4/1/00417316b13a588aa04421dee9605cbd/_Podcasts_2.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Arts"
+   ],
+   "newest": 1798206840000
+  },
   {
    "feed": "https://feeds.simplecast.com/MHPm_z9Y",
    "title": "Been There, Done That",
@@ -118,18 +158,6 @@
    "newest": 1798088400000
   },
   {
-   "feed": "https://feeds.libsyn.com/469428/rss",
-   "title": "Η Εφημερίδα των Συντακτών",
-   "author": "efsyn.gr",
-   "image": "https://static.libsyn.com/p/assets/0/0/4/1/00417316b13a588aa04421dee9605cbd/_Podcasts_2.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Arts"
-   ],
-   "newest": 1798066500000
-  },
-  {
    "feed": "https://anchor.fm/s/315a99d0/podcast/rss",
    "title": "True Crime Αλα Ελληνικά",
    "author": "Mirto",
@@ -199,18 +227,6 @@
     "Education"
    ],
    "newest": 1798024508000
-  },
-  {
-   "feed": "https://anchor.fm/s/1fab1610/podcast/rss",
-   "title": "Shot Clock Podcast",
-   "author": "Shot Clock",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/5213060/5213060-1604508154601-0dae624ad56e7.jpg",
-   "language": "el",
-   "categories": [
-    "Sports",
-    "Basketball"
-   ],
-   "newest": 1798023364000
   },
   {
    "feed": "https://anchor.fm/s/15c65420/podcast/rss",
@@ -356,22 +372,6 @@
    "newest": 1797665400000
   },
   {
-   "feed": "https://feeds.simplecast.com/oDFHCxjS",
-   "title": "Σκληρές αλήθειες",
-   "author": "LIFO PODCASTS, ΑΡΗΣ ΔΗΜΟΚΙΔΗΣ",
-   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/72f2083d-7032-411c-b5f6-85ec08b4e3bd/3000x3000/aris-dimokidis-micropragmata-newphotoavatar2025.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Society",
-    "Culture",
-    "Documentary",
-    "News",
-    "News Commentary",
-    "Leisure"
-   ],
-   "newest": 1797652217000
-  },
-  {
    "feed": "https://feeds.simplecast.com/u14O25aF",
    "title": "Ζοσιμάρ",
    "author": "SPORT24 | Θέμης Καίσαρης",
@@ -468,6 +468,53 @@
    "newest": 1796101200000
   },
   {
+   "feed": "https://anchor.fm/s/10b0cc1bc/podcast/rss",
+   "title": "40+",
+   "author": "Athens Voice podcast",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44703527/8ef2916dacee39ea.jpg",
+   "language": "el",
+   "categories": [
+    "Health",
+    "Fitness"
+   ],
+   "newest": 1798277400000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/r02Ugxuo",
+   "title": "ATHENS VOICE Podcast",
+   "author": "ATHENS VOICE",
+   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Arts",
+    "Music"
+   ],
+   "newest": 1798277400000
+  },
+  {
+   "feed": "https://anchor.fm/s/1017fbb2c/podcast/rss",
+   "title": "Ο κόσμος και η Ελλάδα",
+   "author": "ΣΚΑΪ Podcasts | Άρης Πορτοσάλτε",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43101155/43101155-1770307089923-00b8c586ba0e1.jpg",
+   "language": "el",
+   "categories": [
+    "News"
+   ],
+   "newest": 1798272900000
+  },
+  {
+   "feed": "https://anchor.fm/s/100880c24/podcast/rss",
+   "title": "Μυθιστορίες",
+   "author": "christinabravou",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42938833/42938833-1770398108494-3879584d51503.jpg",
+   "language": "el",
+   "categories": [
+    "Arts",
+    "Books"
+   ],
+   "newest": 1798268400000
+  },
+  {
    "feed": "https://rss.buzzsprout.com/1904089.rss",
    "title": "Τα podcasts του Newshub.gr",
    "author": "newshub.gr",
@@ -492,18 +539,6 @@
     "Fitness"
    ],
    "newest": 1798174800000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/r02Ugxuo",
-   "title": "ATHENS VOICE Podcast",
-   "author": "ATHENS VOICE",
-   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Arts",
-    "Music"
-   ],
-   "newest": 1798114828000
   },
   {
    "feed": "https://feeds.acast.com/public/shows/61ebe716fd33c00012c9abe4",
@@ -700,18 +735,6 @@
    "newest": 1797924600000
   },
   {
-   "feed": "https://anchor.fm/s/100880c24/podcast/rss",
-   "title": "Μυθιστορίες",
-   "author": "christinabravou",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42938833/42938833-1770398108494-3879584d51503.jpg",
-   "language": "el",
-   "categories": [
-    "Arts",
-    "Books"
-   ],
-   "newest": 1797922800000
-  },
-  {
    "feed": "https://anchor.fm/s/10a6c69b0/podcast/rss",
    "title": "H κατάσταση των πραγμάτων",
    "author": "LiFO PODCASTS",
@@ -783,29 +806,6 @@
     "True Crime"
    ],
    "newest": 1797786000000
-  },
-  {
-   "feed": "https://anchor.fm/s/10b0cc1bc/podcast/rss",
-   "title": "40+",
-   "author": "Athens Voice podcast",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44703527/8ef2916dacee39ea.jpg",
-   "language": "el",
-   "categories": [
-    "Health",
-    "Fitness"
-   ],
-   "newest": 1797672600000
-  },
-  {
-   "feed": "https://anchor.fm/s/1017fbb2c/podcast/rss",
-   "title": "Ο κόσμος και η Ελλάδα",
-   "author": "ΣΚΑΪ Podcasts | Άρης Πορτοσάλτε",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43101155/43101155-1770307089923-00b8c586ba0e1.jpg",
-   "language": "el",
-   "categories": [
-    "News"
-   ],
-   "newest": 1797668100000
   },
   {
    "feed": "https://anchor.fm/s/10c542a88/podcast/rss",
