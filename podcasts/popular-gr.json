@@ -1,7 +1,29 @@
 {
  "version": 1,
- "updated": "2026-12-26T11:02:52.289Z",
+ "updated": "2026-12-27T11:13:59.216Z",
  "shows": [
+  {
+   "feed": "https://feeds.simplecast.com/de_d93JT",
+   "title": "Αληθινά εγκλήματα",
+   "author": "LIFO PODCASTS",
+   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/95e5eebe-4807-4831-9b99-b883b9c35a79/3000x3000/lifo-pods-crimes-avatar-new.jpg?aid=rss_feed",
+   "language": "en",
+   "categories": [
+    "True Crime"
+   ],
+   "newest": 1798347600000
+  },
+  {
+   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
+   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
+   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
+   "language": "el",
+   "categories": [
+    "Comedy"
+   ],
+   "newest": 1798290000000
+  },
   {
    "feed": "https://feeds.simplecast.com/oDFHCxjS",
    "title": "Σκληρές αλήθειες",
@@ -71,17 +93,6 @@
     "Politics"
    ],
    "newest": 1798167600000
-  },
-  {
-   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
-   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
-   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
-   "language": "el",
-   "categories": [
-    "Comedy"
-   ],
-   "newest": 1798138111000
   },
   {
    "feed": "https://anchor.fm/s/f214213c/podcast/rss",
@@ -344,17 +355,6 @@
    "newest": 1797750000000
   },
   {
-   "feed": "https://feeds.simplecast.com/de_d93JT",
-   "title": "Αληθινά εγκλήματα",
-   "author": "LIFO PODCASTS",
-   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/95e5eebe-4807-4831-9b99-b883b9c35a79/3000x3000/lifo-pods-crimes-avatar-new.jpg?aid=rss_feed",
-   "language": "en",
-   "categories": [
-    "True Crime"
-   ],
-   "newest": 1797742800000
-  },
-  {
    "feed": "https://feeds.simplecast.com/i9yQ_6Og",
    "title": "Archaeostoryteller, με τον Θόδωρο Παπακώστα",
    "author": "pod.gr",
@@ -468,6 +468,46 @@
    "newest": 1796101200000
   },
   {
+   "feed": "https://feeds.captivate.fm/theatromeangeligeorgia/",
+   "title": "Θέατρο με Αγγελή Γεωργία, ραδιοφωνικά θεατρικά έργα",
+   "author": "Γεωργια Αγγελή",
+   "image": "https://artwork.captivate.fm/74fdead8-0f21-4023-83fc-099ca3821c21/UOSrUk0fv8TvnDrYQswMtzRK.jpg",
+   "language": "en",
+   "categories": [
+    "Arts",
+    "Fiction",
+    "Drama",
+    "Comedy Fiction"
+   ],
+   "newest": 1798322400000
+  },
+  {
+   "feed": "https://rss.buzzsprout.com/1904089.rss",
+   "title": "Τα podcasts του Newshub.gr",
+   "author": "newshub.gr",
+   "image": "https://storage.buzzsprout.com/6vo3z3zxg28ja1bbft2ykfa1kwf4?.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "News Commentary",
+    "Science",
+    "History"
+   ],
+   "newest": 1798318800000
+  },
+  {
+   "feed": "https://anchor.fm/s/6c166d4c/podcast/rss",
+   "title": "The All-Arounders",
+   "author": "TArounders",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/18034091/18034091-1725277704829-e927ad8c5bbe1.jpg",
+   "language": "el",
+   "categories": [
+    "Sports",
+    "Basketball"
+   ],
+   "newest": 1798302047000
+  },
+  {
    "feed": "https://anchor.fm/s/10b0cc1bc/podcast/rss",
    "title": "40+",
    "author": "Athens Voice podcast",
@@ -513,20 +553,6 @@
     "Books"
    ],
    "newest": 1798268400000
-  },
-  {
-   "feed": "https://rss.buzzsprout.com/1904089.rss",
-   "title": "Τα podcasts του Newshub.gr",
-   "author": "newshub.gr",
-   "image": "https://storage.buzzsprout.com/6vo3z3zxg28ja1bbft2ykfa1kwf4?.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "News Commentary",
-    "Science",
-    "History"
-   ],
-   "newest": 1798192800000
   },
   {
    "feed": "https://anchor.fm/s/10084d964/podcast/rss",
@@ -614,20 +640,6 @@
     "Sports"
    ],
    "newest": 1798072200000
-  },
-  {
-   "feed": "https://feeds.captivate.fm/theatromeangeligeorgia/",
-   "title": "Θέατρο με Αγγελή Γεωργία, ραδιοφωνικά θεατρικά έργα",
-   "author": "Γεωργια Αγγελή",
-   "image": "https://artwork.captivate.fm/74fdead8-0f21-4023-83fc-099ca3821c21/UOSrUk0fv8TvnDrYQswMtzRK.jpg",
-   "language": "en",
-   "categories": [
-    "Arts",
-    "Fiction",
-    "Drama",
-    "Comedy Fiction"
-   ],
-   "newest": 1798063200000
   },
   {
    "feed": "https://anchor.fm/s/f7e7f7c8/podcast/rss",
@@ -772,18 +784,6 @@
     "Politics"
    ],
    "newest": 1797899194000
-  },
-  {
-   "feed": "https://anchor.fm/s/6c166d4c/podcast/rss",
-   "title": "The All-Arounders",
-   "author": "TArounders",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/18034091/18034091-1725277704829-e927ad8c5bbe1.jpg",
-   "language": "el",
-   "categories": [
-    "Sports",
-    "Basketball"
-   ],
-   "newest": 1797885000000
   },
   {
    "feed": "https://anchor.fm/s/112d0f44/podcast/rss",
