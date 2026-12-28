@@ -1,17 +1,33 @@
 {
  "version": 1,
- "updated": "2026-12-27T11:13:59.216Z",
+ "updated": "2026-12-28T13:17:28.592Z",
  "shows": [
   {
-   "feed": "https://feeds.simplecast.com/de_d93JT",
-   "title": "Αληθινά εγκλήματα",
-   "author": "LIFO PODCASTS",
-   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/95e5eebe-4807-4831-9b99-b883b9c35a79/3000x3000/lifo-pods-crimes-avatar-new.jpg?aid=rss_feed",
-   "language": "en",
+   "feed": "https://anchor.fm/s/b607dbac/podcast/rss",
+   "title": "Θα Σας Ειδοποιήσουμε",
+   "author": "Κωνσταντίνος Κίντζιος - Σπύρος Ανδριανός",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/30439683/30439683-1728028922942-80059043147b6.jpg",
+   "language": "el",
    "categories": [
-    "True Crime"
+    "Business"
    ],
-   "newest": 1798347600000
+   "newest": 1798462800000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/D5s7aCt_",
+   "title": "Citizen @ Best 92.6",
+   "author": "Κώστας Γιαννακίδης",
+   "image": "https://image.simplecastcdn.com/images/02346a47-6aac-446c-9cc1-0f2100ca74b0/82797b32-c455-4543-821f-e0312b7af6ae/3000x3000/thumbnail.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Society",
+    "Culture",
+    "Relationships",
+    "Comedy",
+    "Stand-up",
+    "Music"
+   ],
+   "newest": 1798462461000
   },
   {
    "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
@@ -22,7 +38,46 @@
    "categories": [
     "Comedy"
    ],
-   "newest": 1798290000000
+   "newest": 1798459147000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/2x4Sf1Fu",
+   "title": "ΤΟ ΒΗΜΑ Σήμερα",
+   "author": "Alter Ego Media",
+   "image": "https://image.simplecastcdn.com/images/b4ef00a7-e69a-4e86-9ecf-4672cbd11ef0/f9d9e15a-300a-4f55-8229-a9e0b82f2ffb/3000x3000/to-bhma-shmera-podcast-cover.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "News",
+    "Daily News",
+    "News Commentary",
+    "Politics"
+   ],
+   "newest": 1798437600000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/9PdxBfXu",
+   "title": "Ιστορία μιας πόλης",
+   "author": "LIFO PODCASTS",
+   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/8d8ff75f-e58e-48c7-9dd9-13d9ab91c81b/3000x3000/lifo-pods-istoria-avatar-new-2.jpg?aid=rss_feed",
+   "language": "en",
+   "categories": [
+    "History",
+    "Society",
+    "Culture",
+    "Documentary"
+   ],
+   "newest": 1798434000000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/de_d93JT",
+   "title": "Αληθινά εγκλήματα",
+   "author": "LIFO PODCASTS",
+   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/95e5eebe-4807-4831-9b99-b883b9c35a79/3000x3000/lifo-pods-crimes-avatar-new.jpg?aid=rss_feed",
+   "language": "en",
+   "categories": [
+    "True Crime"
+   ],
+   "newest": 1798347600000
   },
   {
    "feed": "https://feeds.simplecast.com/oDFHCxjS",
@@ -79,20 +134,6 @@
     "News Commentary"
    ],
    "newest": 1798185600000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/2x4Sf1Fu",
-   "title": "ΤΟ ΒΗΜΑ Σήμερα",
-   "author": "Alter Ego Media",
-   "image": "https://image.simplecastcdn.com/images/b4ef00a7-e69a-4e86-9ecf-4672cbd11ef0/f9d9e15a-300a-4f55-8229-a9e0b82f2ffb/3000x3000/to-bhma-shmera-podcast-cover.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "News",
-    "Daily News",
-    "News Commentary",
-    "Politics"
-   ],
-   "newest": 1798167600000
   },
   {
    "feed": "https://anchor.fm/s/f214213c/podcast/rss",
@@ -202,33 +243,6 @@
    "newest": 1798036050000
   },
   {
-   "feed": "https://feeds.simplecast.com/D5s7aCt_",
-   "title": "Citizen @ Best 92.6",
-   "author": "Κώστας Γιαννακίδης",
-   "image": "https://image.simplecastcdn.com/images/02346a47-6aac-446c-9cc1-0f2100ca74b0/82797b32-c455-4543-821f-e0312b7af6ae/3000x3000/thumbnail.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Society",
-    "Culture",
-    "Relationships",
-    "Comedy",
-    "Stand-up",
-    "Music"
-   ],
-   "newest": 1798031730000
-  },
-  {
-   "feed": "https://anchor.fm/s/b607dbac/podcast/rss",
-   "title": "Θα Σας Ειδοποιήσουμε",
-   "author": "Κωνσταντίνος Κίντζιος - Σπύρος Ανδριανός",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/30439683/30439683-1728028922942-80059043147b6.jpg",
-   "language": "el",
-   "categories": [
-    "Business"
-   ],
-   "newest": 1798030801000
-  },
-  {
    "feed": "https://anchor.fm/s/f2708404/podcast/rss",
    "title": "Rainbow Mermaids",
    "author": "Rainbow Mermaids",
@@ -305,20 +319,6 @@
     "Politics"
    ],
    "newest": 1797844767000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/9PdxBfXu",
-   "title": "Ιστορία μιας πόλης",
-   "author": "LIFO PODCASTS",
-   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/8d8ff75f-e58e-48c7-9dd9-13d9ab91c81b/3000x3000/lifo-pods-istoria-avatar-new-2.jpg?aid=rss_feed",
-   "language": "en",
-   "categories": [
-    "History",
-    "Society",
-    "Culture",
-    "Documentary"
-   ],
-   "newest": 1797829200000
   },
   {
    "feed": "https://anchor.fm/s/115152eec/podcast/rss",
@@ -468,18 +468,19 @@
    "newest": 1796101200000
   },
   {
-   "feed": "https://feeds.captivate.fm/theatromeangeligeorgia/",
-   "title": "Θέατρο με Αγγελή Γεωργία, ραδιοφωνικά θεατρικά έργα",
-   "author": "Γεωργια Αγγελή",
-   "image": "https://artwork.captivate.fm/74fdead8-0f21-4023-83fc-099ca3821c21/UOSrUk0fv8TvnDrYQswMtzRK.jpg",
-   "language": "en",
+   "feed": "https://feeds.simplecast.com/zwc2Ldir",
+   "title": "Μια σταγόνα μυθολογία, με τον Δημήτρη Καμπουράκη",
+   "author": "pod.gr",
+   "image": "https://image.simplecastcdn.com/images/a3834ee2-3ca0-469c-95c7-d1bcdeaa75d5/a6310186-b9c1-43c2-b1d6-f8c64b12782a/3000x3000/kab-4.jpg?aid=rss_feed",
+   "language": "el",
    "categories": [
-    "Arts",
     "Fiction",
     "Drama",
-    "Comedy Fiction"
+    "History",
+    "Arts",
+    "Books"
    ],
-   "newest": 1798322400000
+   "newest": 1798440474000
   },
   {
    "feed": "https://rss.buzzsprout.com/1904089.rss",
@@ -493,7 +494,21 @@
     "Science",
     "History"
    ],
-   "newest": 1798318800000
+   "newest": 1798437600000
+  },
+  {
+   "feed": "https://feeds.captivate.fm/theatromeangeligeorgia/",
+   "title": "Θέατρο με Αγγελή Γεωργία, ραδιοφωνικά θεατρικά έργα",
+   "author": "Γεωργια Αγγελή",
+   "image": "https://artwork.captivate.fm/74fdead8-0f21-4023-83fc-099ca3821c21/UOSrUk0fv8TvnDrYQswMtzRK.jpg",
+   "language": "en",
+   "categories": [
+    "Arts",
+    "Fiction",
+    "Drama",
+    "Comedy Fiction"
+   ],
+   "newest": 1798408800000
   },
   {
    "feed": "https://anchor.fm/s/6c166d4c/podcast/rss",
@@ -530,17 +545,6 @@
     "Music"
    ],
    "newest": 1798277400000
-  },
-  {
-   "feed": "https://anchor.fm/s/1017fbb2c/podcast/rss",
-   "title": "Ο κόσμος και η Ελλάδα",
-   "author": "ΣΚΑΪ Podcasts | Άρης Πορτοσάλτε",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43101155/43101155-1770307089923-00b8c586ba0e1.jpg",
-   "language": "el",
-   "categories": [
-    "News"
-   ],
-   "newest": 1798272900000
   },
   {
    "feed": "https://anchor.fm/s/100880c24/podcast/rss",
@@ -808,6 +812,17 @@
    "newest": 1797786000000
   },
   {
+   "feed": "https://anchor.fm/s/1017fbb2c/podcast/rss",
+   "title": "Ο κόσμος και η Ελλάδα",
+   "author": "ΣΚΑΪ Podcasts | Άρης Πορτοσάλτε",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43101155/43101155-1770307089923-00b8c586ba0e1.jpg",
+   "language": "el",
+   "categories": [
+    "News"
+   ],
+   "newest": 1797668100000
+  },
+  {
    "feed": "https://anchor.fm/s/10c542a88/podcast/rss",
    "title": "POP για τις Δύσκολες Ώρες",
    "author": "OneMan | Θοδωρής Δημητρόπουλος - Ιωσηφίνα Γριβέα",
@@ -881,21 +896,6 @@
     "Mental Health"
    ],
    "newest": 1797346722000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/zwc2Ldir",
-   "title": "Μια σταγόνα μυθολογία, με τον Δημήτρη Καμπουράκη",
-   "author": "pod.gr",
-   "image": "https://image.simplecastcdn.com/images/a3834ee2-3ca0-469c-95c7-d1bcdeaa75d5/a6310186-b9c1-43c2-b1d6-f8c64b12782a/3000x3000/kab-4.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Fiction",
-    "Drama",
-    "History",
-    "Arts",
-    "Books"
-   ],
-   "newest": 1797240314000
   },
   {
    "feed": "https://anchor.fm/s/1091a6ea4/podcast/rss",
@@ -1095,7 +1095,7 @@
       "Stand-up",
       "Music"
      ],
-     "newest": 1798031730000
+     "newest": 1798462461000
     }
    ]
   },
