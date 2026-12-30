@@ -1,17 +1,48 @@
 {
  "version": 1,
- "updated": "2026-12-29T12:43:17.539Z",
+ "updated": "2026-12-30T11:57:34.561Z",
  "shows": [
   {
-   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
-   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
-   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
+   "feed": "https://feeds.libsyn.com/469428/rss",
+   "title": "Η Εφημερίδα των Συντακτών",
+   "author": "efsyn.gr",
+   "image": "https://static.libsyn.com/p/assets/0/0/4/1/00417316b13a588aa04421dee9605cbd/_Podcasts_2.jpg",
    "language": "el",
    "categories": [
-    "Comedy"
+    "News",
+    "Arts"
    ],
-   "newest": 1798545528000
+   "newest": 1798624920000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/2x4Sf1Fu",
+   "title": "ΤΟ ΒΗΜΑ Σήμερα",
+   "author": "Alter Ego Media",
+   "image": "https://image.simplecastcdn.com/images/b4ef00a7-e69a-4e86-9ecf-4672cbd11ef0/f9d9e15a-300a-4f55-8229-a9e0b82f2ffb/3000x3000/to-bhma-shmera-podcast-cover.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "News",
+    "Daily News",
+    "News Commentary",
+    "Politics"
+   ],
+   "newest": 1798599600000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/D5s7aCt_",
+   "title": "Citizen @ Best 92.6",
+   "author": "Κώστας Γιαννακίδης",
+   "image": "https://image.simplecastcdn.com/images/02346a47-6aac-446c-9cc1-0f2100ca74b0/82797b32-c455-4543-821f-e0312b7af6ae/3000x3000/thumbnail.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Society",
+    "Culture",
+    "Relationships",
+    "Comedy",
+    "Stand-up",
+    "Music"
+   ],
+   "newest": 1798550045000
   },
   {
    "feed": "https://anchor.fm/s/7eb95540/podcast/rss",
@@ -64,20 +95,6 @@
    "newest": 1798520400000
   },
   {
-   "feed": "https://feeds.simplecast.com/2x4Sf1Fu",
-   "title": "ΤΟ ΒΗΜΑ Σήμερα",
-   "author": "Alter Ego Media",
-   "image": "https://image.simplecastcdn.com/images/b4ef00a7-e69a-4e86-9ecf-4672cbd11ef0/f9d9e15a-300a-4f55-8229-a9e0b82f2ffb/3000x3000/to-bhma-shmera-podcast-cover.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "News",
-    "Daily News",
-    "News Commentary",
-    "Politics"
-   ],
-   "newest": 1798513200000
-  },
-  {
    "feed": "https://anchor.fm/s/1fab1610/podcast/rss",
    "title": "Shot Clock Podcast",
    "author": "Shot Clock",
@@ -101,20 +118,15 @@
    "newest": 1798462800000
   },
   {
-   "feed": "https://feeds.simplecast.com/D5s7aCt_",
-   "title": "Citizen @ Best 92.6",
-   "author": "Κώστας Γιαννακίδης",
-   "image": "https://image.simplecastcdn.com/images/02346a47-6aac-446c-9cc1-0f2100ca74b0/82797b32-c455-4543-821f-e0312b7af6ae/3000x3000/thumbnail.jpg?aid=rss_feed",
+   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
+   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
+   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
    "language": "el",
    "categories": [
-    "Society",
-    "Culture",
-    "Relationships",
-    "Comedy",
-    "Stand-up",
-    "Music"
+    "Comedy"
    ],
-   "newest": 1798462461000
+   "newest": 1798459147000
   },
   {
    "feed": "https://feeds.simplecast.com/9PdxBfXu",
@@ -140,18 +152,6 @@
     "True Crime"
    ],
    "newest": 1798347600000
-  },
-  {
-   "feed": "https://feeds.libsyn.com/469428/rss",
-   "title": "Η Εφημερίδα των Συντακτών",
-   "author": "efsyn.gr",
-   "image": "https://static.libsyn.com/p/assets/0/0/4/1/00417316b13a588aa04421dee9605cbd/_Podcasts_2.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Arts"
-   ],
-   "newest": 1798325400000
   },
   {
    "feed": "https://feeds.simplecast.com/oDFHCxjS",
@@ -468,6 +468,20 @@
    "newest": 1796662964000
   },
   {
+   "feed": "https://feeds.acast.com/public/shows/6a2a988285cf45e0eb7d6573",
+   "title": "K Politics",
+   "author": "Kathimerini",
+   "image": "https://assets.pippa.io/shows/6a2a988285cf45e0eb7d6573/1781184432594-2012f289-7a85-4da1-a9b4-0eaf2391b9fd.jpeg",
+   "language": "el",
+   "categories": [
+    "News",
+    "Politics",
+    "Business News",
+    "Daily News"
+   ],
+   "newest": 1798627487000
+  },
+  {
    "feed": "https://feeds.simplecast.com/r02Ugxuo",
    "title": "ATHENS VOICE Podcast",
    "author": "ATHENS VOICE",
@@ -477,7 +491,7 @@
     "Arts",
     "Music"
    ],
-   "newest": 1798539811000
+   "newest": 1798623000000
   },
   {
    "feed": "https://rss.buzzsprout.com/1904089.rss",
@@ -491,19 +505,7 @@
     "Science",
     "History"
    ],
-   "newest": 1798538400000
-  },
-  {
-   "feed": "https://anchor.fm/s/10084d964/podcast/rss",
-   "title": "Ψυχή και Σώμα",
-   "author": "LiFO Podcasts",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42936737/42936737-1738074432411-842e7a7e8aece.jpg",
-   "language": "el",
-   "categories": [
-    "Health",
-    "Fitness"
-   ],
-   "newest": 1798520400000
+   "newest": 1798606800000
   },
   {
    "feed": "https://feeds.captivate.fm/theatromeangeligeorgia/",
@@ -517,7 +519,31 @@
     "Drama",
     "Comedy Fiction"
    ],
-   "newest": 1798495200000
+   "newest": 1798581600000
+  },
+  {
+   "feed": "https://feeds.acast.com/public/shows/63d3cf10352a2600114f83e9",
+   "title": "Pick 'n' Popa",
+   "author": "Betarades.gr | Μένεγος - Καραμάνης",
+   "image": "https://assets.pippa.io/shows/63d3cf10352a2600114f83e9/1674827514158-d1d6aa42b17b6428061c1d3ff3746ddd.jpeg",
+   "language": "el",
+   "categories": [
+    "Sports",
+    "Basketball"
+   ],
+   "newest": 1798553044000
+  },
+  {
+   "feed": "https://anchor.fm/s/10084d964/podcast/rss",
+   "title": "Ψυχή και Σώμα",
+   "author": "LiFO Podcasts",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42936737/42936737-1738074432411-842e7a7e8aece.jpg",
+   "language": "el",
+   "categories": [
+    "Health",
+    "Fitness"
+   ],
+   "newest": 1798520400000
   },
   {
    "feed": "https://anchor.fm/s/de0c2a40/podcast/rss",
@@ -616,20 +642,6 @@
     "Soccer"
    ],
    "newest": 1798105200000
-  },
-  {
-   "feed": "https://feeds.acast.com/public/shows/6a2a988285cf45e0eb7d6573",
-   "title": "K Politics",
-   "author": "Kathimerini",
-   "image": "https://assets.pippa.io/shows/6a2a988285cf45e0eb7d6573/1781184432594-2012f289-7a85-4da1-a9b4-0eaf2391b9fd.jpeg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Politics",
-    "Business News",
-    "Daily News"
-   ],
-   "newest": 1798104335000
   },
   {
    "feed": "https://sacredbelt.com/feed/kati-na-kaiei",
@@ -732,18 +744,6 @@
     "Stories for Kids"
    ],
    "newest": 1797947856000
-  },
-  {
-   "feed": "https://feeds.acast.com/public/shows/63d3cf10352a2600114f83e9",
-   "title": "Pick 'n' Popa",
-   "author": "Betarades.gr | Μένεγος - Καραμάνης",
-   "image": "https://assets.pippa.io/shows/63d3cf10352a2600114f83e9/1674827514158-d1d6aa42b17b6428061c1d3ff3746ddd.jpeg",
-   "language": "el",
-   "categories": [
-    "Sports",
-    "Basketball"
-   ],
-   "newest": 1797947783000
   },
   {
    "feed": "https://anchor.fm/s/ccc0c5c/podcast/rss",
@@ -1095,7 +1095,7 @@
       "Stand-up",
       "Music"
      ],
-     "newest": 1798462461000
+     "newest": 1798550045000
     }
    ]
   },
