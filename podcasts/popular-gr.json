@@ -1,18 +1,57 @@
 {
  "version": 1,
- "updated": "2026-12-30T11:57:34.561Z",
+ "updated": "2026-12-31T12:26:25.494Z",
  "shows": [
   {
-   "feed": "https://feeds.libsyn.com/469428/rss",
-   "title": "Η Εφημερίδα των Συντακτών",
-   "author": "efsyn.gr",
-   "image": "https://static.libsyn.com/p/assets/0/0/4/1/00417316b13a588aa04421dee9605cbd/_Podcasts_2.jpg",
+   "feed": "https://anchor.fm/s/100a5a1f8/podcast/rss",
+   "title": "ΑΥΤΟΙ 3-0",
+   "author": "OneMan | Ρεπαπή - Μπιράκου - Γιαννόπουλος",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42958222/c068ed2407c10475.jpg",
    "language": "el",
    "categories": [
     "News",
-    "Arts"
+    "Entertainment News"
    ],
-   "newest": 1798624920000
+   "newest": 1798714545000
+  },
+  {
+   "feed": "https://anchor.fm/s/7eb95540/podcast/rss",
+   "title": "Ράδιο 98.4",
+   "author": "Ράδιο 98.4",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/21160752/21160752-1728294434194-4729c808388ee.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "News Commentary"
+   ],
+   "newest": 1798710380000
+  },
+  {
+   "feed": "https://rss.buzzsprout.com/2067941.rss",
+   "title": "Nadia Talks Wellness",
+   "author": "Nadia Boule",
+   "image": "https://storage.buzzsprout.com/4v96042qilmfpkta2yrh1arr8478?.jpg",
+   "language": "el",
+   "categories": [
+    "Health",
+    "Fitness",
+    "Education",
+    "Science"
+   ],
+   "newest": 1798700400000
+  },
+  {
+   "feed": "https://anchor.fm/s/f214213c/podcast/rss",
+   "title": "Χρονοκάψουλα",
+   "author": "SoundSphereMedia",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40514055/40514055-1786701972908-bf14a7071f056.jpg",
+   "language": "el",
+   "categories": [
+    "Society",
+    "Culture",
+    "Documentary"
+   ],
+   "newest": 1798689600000
   },
   {
    "feed": "https://feeds.simplecast.com/2x4Sf1Fu",
@@ -26,7 +65,30 @@
     "News Commentary",
     "Politics"
    ],
-   "newest": 1798599600000
+   "newest": 1798686000000
+  },
+  {
+   "feed": "https://anchor.fm/s/1fab1610/podcast/rss",
+   "title": "Shot Clock Podcast",
+   "author": "Shot Clock",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/5213060/5213060-1604508154601-0dae624ad56e7.jpg",
+   "language": "el",
+   "categories": [
+    "Sports",
+    "Basketball"
+   ],
+   "newest": 1798674599000
+  },
+  {
+   "feed": "https://anchor.fm/s/315a99d0/podcast/rss",
+   "title": "True Crime Αλα Ελληνικά",
+   "author": "Mirto",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded/8180212/8180212-1597509219144-51e5e50c1f01.jpg",
+   "language": "el",
+   "categories": [
+    "True Crime"
+   ],
+   "newest": 1798665718000
   },
   {
    "feed": "https://feeds.simplecast.com/D5s7aCt_",
@@ -42,19 +104,53 @@
     "Stand-up",
     "Music"
    ],
-   "newest": 1798550045000
+   "newest": 1798639548000
   },
   {
-   "feed": "https://anchor.fm/s/7eb95540/podcast/rss",
-   "title": "Ράδιο 98.4",
-   "author": "Ράδιο 98.4",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/21160752/21160752-1728294434194-4729c808388ee.jpg",
+   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
+   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
+   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
+   "language": "el",
+   "categories": [
+    "Comedy"
+   ],
+   "newest": 1798631945000
+  },
+  {
+   "feed": "https://feeds.libsyn.com/469428/rss",
+   "title": "Η Εφημερίδα των Συντακτών",
+   "author": "efsyn.gr",
+   "image": "https://static.libsyn.com/p/assets/0/0/4/1/00417316b13a588aa04421dee9605cbd/_Podcasts_2.jpg",
    "language": "el",
    "categories": [
     "News",
-    "News Commentary"
+    "Arts"
    ],
-   "newest": 1798540798000
+   "newest": 1798624920000
+  },
+  {
+   "feed": "https://anchor.fm/s/fb3029a0/podcast/rss",
+   "title": "Βελανίδια κανείς;",
+   "author": "Λευτέρης Κοκκίνης",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42042376/42042376-1765919557098-7c88b8998416.jpg",
+   "language": "el",
+   "categories": [
+    "History"
+   ],
+   "newest": 1798603200000
+  },
+  {
+   "feed": "https://anchor.fm/s/15c65420/podcast/rss",
+   "title": "Μάθε το παιχνίδι του χρήματος | Game of Money",
+   "author": "Alexios Vandoros",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/3553192/3553192-1682752395983-194398fd1296.jpg",
+   "language": "el",
+   "categories": [
+    "Business",
+    "Entrepreneurship"
+   ],
+   "newest": 1798599600000
   },
   {
    "feed": "https://feeds.acast.com/public/shows/6017fdf9312dd56dd20b09ca",
@@ -95,18 +191,6 @@
    "newest": 1798520400000
   },
   {
-   "feed": "https://anchor.fm/s/1fab1610/podcast/rss",
-   "title": "Shot Clock Podcast",
-   "author": "Shot Clock",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/5213060/5213060-1604508154601-0dae624ad56e7.jpg",
-   "language": "el",
-   "categories": [
-    "Sports",
-    "Basketball"
-   ],
-   "newest": 1798487381000
-  },
-  {
    "feed": "https://anchor.fm/s/b607dbac/podcast/rss",
    "title": "Θα Σας Ειδοποιήσουμε",
    "author": "Κωνσταντίνος Κίντζιος - Σπύρος Ανδριανός",
@@ -116,17 +200,6 @@
     "Business"
    ],
    "newest": 1798462800000
-  },
-  {
-   "feed": "https://anchor.fm/s/fe59e6fc/podcast/rss",
-   "title": "Ό,τι να 'ναι με τον Μάνο Βουλαρίνο",
-   "author": "ΣΚΑΪ Podcasts | Μάνος Βουλαρίνος",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42573047/42573047-1733413197056-84cc206709482.jpg",
-   "language": "el",
-   "categories": [
-    "Comedy"
-   ],
-   "newest": 1798459147000
   },
   {
    "feed": "https://feeds.simplecast.com/9PdxBfXu",
@@ -186,19 +259,6 @@
    "newest": 1798185600000
   },
   {
-   "feed": "https://anchor.fm/s/f214213c/podcast/rss",
-   "title": "Χρονοκάψουλα",
-   "author": "SoundSphereMedia",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40514055/40514055-1786701972908-bf14a7071f056.jpg",
-   "language": "el",
-   "categories": [
-    "Society",
-    "Culture",
-    "Documentary"
-   ],
-   "newest": 1798136433000
-  },
-  {
    "feed": "https://sacredbelt.com/feed/koinonika-anetoimos",
    "title": "Κοινωνικά Ανέτοιμος",
    "author": "Μάκης Παπασημακόπουλος",
@@ -211,32 +271,6 @@
    "newest": 1798119000000
   },
   {
-   "feed": "https://anchor.fm/s/100a5a1f8/podcast/rss",
-   "title": "ΑΥΤΟΙ 3-0",
-   "author": "OneMan | Ρεπαπή - Μπιράκου - Γιαννόπουλος",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42958222/c068ed2407c10475.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "Entertainment News"
-   ],
-   "newest": 1798105891000
-  },
-  {
-   "feed": "https://rss.buzzsprout.com/2067941.rss",
-   "title": "Nadia Talks Wellness",
-   "author": "Nadia Boule",
-   "image": "https://storage.buzzsprout.com/4v96042qilmfpkta2yrh1arr8478?.jpg",
-   "language": "el",
-   "categories": [
-    "Health",
-    "Fitness",
-    "Education",
-    "Science"
-   ],
-   "newest": 1798095600000
-  },
-  {
    "feed": "https://anchor.fm/s/feb3f548/podcast/rss",
    "title": "Άλλο ένα podcast 3.0 - Θωμάς Ζάμπρας",
    "author": "LIFO PODCASTS, ΘΩΜΑΣ ΖΑΜΠΡΑΣ",
@@ -246,17 +280,6 @@
     "Comedy"
    ],
    "newest": 1798088400000
-  },
-  {
-   "feed": "https://anchor.fm/s/315a99d0/podcast/rss",
-   "title": "True Crime Αλα Ελληνικά",
-   "author": "Mirto",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded/8180212/8180212-1597509219144-51e5e50c1f01.jpg",
-   "language": "el",
-   "categories": [
-    "True Crime"
-   ],
-   "newest": 1798060886000
   },
   {
    "feed": "https://anchor.fm/s/10946c3dc/podcast/rss",
@@ -290,18 +313,6 @@
     "Education"
    ],
    "newest": 1798024508000
-  },
-  {
-   "feed": "https://anchor.fm/s/15c65420/podcast/rss",
-   "title": "Μάθε το παιχνίδι του χρήματος | Game of Money",
-   "author": "Alexios Vandoros",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/3553192/3553192-1682752395983-194398fd1296.jpg",
-   "language": "el",
-   "categories": [
-    "Business",
-    "Entrepreneurship"
-   ],
-   "newest": 1797994800000
   },
   {
    "feed": "https://feeds.simplecast.com/ONrTCD_T",
@@ -399,17 +410,6 @@
    "newest": 1797580800000
   },
   {
-   "feed": "https://anchor.fm/s/fb3029a0/podcast/rss",
-   "title": "Βελανίδια κανείς;",
-   "author": "Λευτέρης Κοκκίνης",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42042376/42042376-1765919557098-7c88b8998416.jpg",
-   "language": "el",
-   "categories": [
-    "History"
-   ],
-   "newest": 1797393600000
-  },
-  {
    "feed": "https://feeds.simplecast.com/nr4NPOXG",
    "title": "ΤΟ ΒΗΜΑ στην Ιστορία",
    "author": "Alter Ego Media",
@@ -468,6 +468,54 @@
    "newest": 1796662964000
   },
   {
+   "feed": "https://feeds.simplecast.com/r02Ugxuo",
+   "title": "ATHENS VOICE Podcast",
+   "author": "ATHENS VOICE",
+   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Arts",
+    "Music"
+   ],
+   "newest": 1798703818000
+  },
+  {
+   "feed": "https://rss.buzzsprout.com/1942324.rss",
+   "title": "Όλα είναι δρόμος",
+   "author": "Γιώργος Σαββίδης",
+   "image": "https://storage.buzzsprout.com/7fb5be2yqtncq40rpoqn5bq3avci?.jpg",
+   "language": "el",
+   "categories": [
+    "Sports",
+    "Running",
+    "Health",
+    "Fitness"
+   ],
+   "newest": 1798700400000
+  },
+  {
+   "feed": "https://feed.podbean.com/miastigmiparafrosinis/feed.xml",
+   "title": "Μια στιγμή παραφροσύνης",
+   "author": "Christos Sotirakopoulos",
+   "image": "https://pbcdn1.podbean.com/imglogo/image-logo/19197671/Mia_Stigmi_Parafrosinis_Cover_7giiv.jpg",
+   "language": "el",
+   "categories": [
+    "Sports"
+   ],
+   "newest": 1798677000000
+  },
+  {
+   "feed": "https://anchor.fm/s/ccc0c5c/podcast/rss",
+   "title": "3 στον αέρα",
+   "author": "Insomnia.gr",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded/2046991/2046991-1600186770497-f54057cc73e2d.jpg",
+   "language": "el",
+   "categories": [
+    "Technology"
+   ],
+   "newest": 1798632459000
+  },
+  {
    "feed": "https://feeds.acast.com/public/shows/6a2a988285cf45e0eb7d6573",
    "title": "K Politics",
    "author": "Kathimerini",
@@ -482,16 +530,30 @@
    "newest": 1798627487000
   },
   {
-   "feed": "https://feeds.simplecast.com/r02Ugxuo",
-   "title": "ATHENS VOICE Podcast",
-   "author": "ATHENS VOICE",
-   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
+   "feed": "https://anchor.fm/s/100880c24/podcast/rss",
+   "title": "Μυθιστορίες",
+   "author": "christinabravou",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42938833/42938833-1770398108494-3879584d51503.jpg",
    "language": "el",
    "categories": [
     "Arts",
-    "Music"
+    "Books"
    ],
-   "newest": 1798623000000
+   "newest": 1798614000000
+  },
+  {
+   "feed": "https://feeds.captivate.fm/theatromeangeligeorgia/",
+   "title": "Θέατρο με Αγγελή Γεωργία, ραδιοφωνικά θεατρικά έργα",
+   "author": "Γεωργια Αγγελή",
+   "image": "https://artwork.captivate.fm/74fdead8-0f21-4023-83fc-099ca3821c21/UOSrUk0fv8TvnDrYQswMtzRK.jpg",
+   "language": "en",
+   "categories": [
+    "Arts",
+    "Fiction",
+    "Drama",
+    "Comedy Fiction"
+   ],
+   "newest": 1798614000000
   },
   {
    "feed": "https://rss.buzzsprout.com/1904089.rss",
@@ -508,18 +570,15 @@
    "newest": 1798606800000
   },
   {
-   "feed": "https://feeds.captivate.fm/theatromeangeligeorgia/",
-   "title": "Θέατρο με Αγγελή Γεωργία, ραδιοφωνικά θεατρικά έργα",
-   "author": "Γεωργια Αγγελή",
-   "image": "https://artwork.captivate.fm/74fdead8-0f21-4023-83fc-099ca3821c21/UOSrUk0fv8TvnDrYQswMtzRK.jpg",
-   "language": "en",
+   "feed": "https://anchor.fm/s/112d0f44/podcast/rss",
+   "title": "Business Talks",
+   "author": "Business Review Greece",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/2781657/2781657-1735162596127-802a9d7d05008.jpg",
+   "language": "el",
    "categories": [
-    "Arts",
-    "Fiction",
-    "Drama",
-    "Comedy Fiction"
+    "Business"
    ],
-   "newest": 1798581600000
+   "newest": 1798563601000
   },
   {
    "feed": "https://feeds.acast.com/public/shows/63d3cf10352a2600114f83e9",
@@ -620,18 +679,6 @@
    "newest": 1798277400000
   },
   {
-   "feed": "https://anchor.fm/s/100880c24/podcast/rss",
-   "title": "Μυθιστορίες",
-   "author": "christinabravou",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42938833/42938833-1770398108494-3879584d51503.jpg",
-   "language": "el",
-   "categories": [
-    "Arts",
-    "Books"
-   ],
-   "newest": 1798268400000
-  },
-  {
    "feed": "https://sacredbelt.com/feed/calcio-sbagliato",
    "title": "Calcio Sbagliato",
    "author": "Δημήτρης Χρυσικός, Στέλιος Καρακάσης",
@@ -654,31 +701,6 @@
     "Fashion"
    ],
    "newest": 1798099200000
-  },
-  {
-   "feed": "https://rss.buzzsprout.com/1942324.rss",
-   "title": "Όλα είναι δρόμος",
-   "author": "Γιώργος Σαββίδης",
-   "image": "https://storage.buzzsprout.com/7fb5be2yqtncq40rpoqn5bq3avci?.jpg",
-   "language": "el",
-   "categories": [
-    "Sports",
-    "Running",
-    "Health",
-    "Fitness"
-   ],
-   "newest": 1798095600000
-  },
-  {
-   "feed": "https://feed.podbean.com/miastigmiparafrosinis/feed.xml",
-   "title": "Μια στιγμή παραφροσύνης",
-   "author": "Christos Sotirakopoulos",
-   "image": "https://pbcdn1.podbean.com/imglogo/image-logo/19197671/Mia_Stigmi_Parafrosinis_Cover_7giiv.jpg",
-   "language": "el",
-   "categories": [
-    "Sports"
-   ],
-   "newest": 1798072200000
   },
   {
    "feed": "https://anchor.fm/s/f7e7f7c8/podcast/rss",
@@ -746,17 +768,6 @@
    "newest": 1797947856000
   },
   {
-   "feed": "https://anchor.fm/s/ccc0c5c/podcast/rss",
-   "title": "3 στον αέρα",
-   "author": "Insomnia.gr",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded/2046991/2046991-1600186770497-f54057cc73e2d.jpg",
-   "language": "el",
-   "categories": [
-    "Technology"
-   ],
-   "newest": 1797942734000
-  },
-  {
    "feed": "https://feeds.simplecast.com/SMLsKAoX",
    "title": "Νέα γυναίκα μόνη, ΔΕΝ ψάχνει, με τη Ναταλία Αργυράκη",
    "author": "pod.gr",
@@ -811,17 +822,6 @@
     "Politics"
    ],
    "newest": 1797899194000
-  },
-  {
-   "feed": "https://anchor.fm/s/112d0f44/podcast/rss",
-   "title": "Business Talks",
-   "author": "Business Review Greece",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/2781657/2781657-1735162596127-802a9d7d05008.jpg",
-   "language": "el",
-   "categories": [
-    "Business"
-   ],
-   "newest": 1797868800000
   },
   {
    "feed": "https://anchor.fm/s/10b0cb53c/podcast/rss",
@@ -1095,7 +1095,7 @@
       "Stand-up",
       "Music"
      ],
-     "newest": 1798550045000
+     "newest": 1798639548000
     }
    ]
   },
@@ -1119,7 +1119,7 @@
       "News",
       "News Commentary"
      ],
-     "newest": 1798540798000
+     "newest": 1798710380000
     }
    ]
   },
@@ -1141,7 +1141,7 @@
      "categories": [
       "Music"
      ],
-     "newest": 1798535292000
+     "newest": 1798710586000
     }
    ]
   }
