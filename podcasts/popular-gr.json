@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2027-01-01T12:54:31.280Z",
+ "updated": "2027-01-02T11:34:18.590Z",
  "shows": [
+  {
+   "feed": "https://feeds.simplecast.com/i9yQ_6Og",
+   "title": "Archaeostoryteller, με τον Θόδωρο Παπακώστα",
+   "author": "pod.gr",
+   "image": "https://image.simplecastcdn.com/images/a3834ee2-3ca0-469c-95c7-d1bcdeaa75d5/9e30538b-045a-412e-b92f-b572d2581d8e/3000x3000/archaeostoryteller-2-1.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "History",
+    "Society",
+    "Culture",
+    "Places",
+    "Travel",
+    "Science",
+    "Social Sciences"
+   ],
+   "newest": 1798875000000
+  },
   {
    "feed": "https://feeds.libsyn.com/469428/rss",
    "title": "Η Εφημερίδα των Συντακτών",
@@ -378,23 +395,6 @@
    "newest": 1797778974000
   },
   {
-   "feed": "https://feeds.simplecast.com/i9yQ_6Og",
-   "title": "Archaeostoryteller, με τον Θόδωρο Παπακώστα",
-   "author": "pod.gr",
-   "image": "https://image.simplecastcdn.com/images/a3834ee2-3ca0-469c-95c7-d1bcdeaa75d5/9e30538b-045a-412e-b92f-b572d2581d8e/3000x3000/archaeostoryteller-2-1.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "History",
-    "Society",
-    "Culture",
-    "Places",
-    "Travel",
-    "Science",
-    "Social Sciences"
-   ],
-   "newest": 1797665400000
-  },
-  {
    "feed": "https://feeds.simplecast.com/u14O25aF",
    "title": "Ζοσιμάρ",
    "author": "SPORT24 | Θέμης Καίσαρης",
@@ -468,6 +468,58 @@
    "newest": 1796662964000
   },
   {
+   "feed": "https://anchor.fm/s/10b0cc1bc/podcast/rss",
+   "title": "40+",
+   "author": "Athens Voice podcast",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44703527/8ef2916dacee39ea.jpg",
+   "language": "el",
+   "categories": [
+    "Health",
+    "Fitness"
+   ],
+   "newest": 1798882200000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/r02Ugxuo",
+   "title": "ATHENS VOICE Podcast",
+   "author": "ATHENS VOICE",
+   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Arts",
+    "Music"
+   ],
+   "newest": 1798882200000
+  },
+  {
+   "feed": "https://rss.buzzsprout.com/1904089.rss",
+   "title": "Τα podcasts του Newshub.gr",
+   "author": "newshub.gr",
+   "image": "https://storage.buzzsprout.com/6vo3z3zxg28ja1bbft2ykfa1kwf4?.jpg",
+   "language": "el",
+   "categories": [
+    "News",
+    "News Commentary",
+    "Science",
+    "History"
+   ],
+   "newest": 1798869600000
+  },
+  {
+   "feed": "https://feeds.simplecast.com/csbIsi_A",
+   "title": "The Review",
+   "author": "LIFO PODCASTS",
+   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/c2814fc5-b8e5-4989-9252-d6a0d7ce7d37/3000x3000/podcast-thereview-avatar-newlow.jpg?aid=rss_feed",
+   "language": "el",
+   "categories": [
+    "Arts",
+    "Performing Arts",
+    "Visual Arts",
+    "Books"
+   ],
+   "newest": 1798866000000
+  },
+  {
    "feed": "https://feeds.simplecast.com/qX1hSwFW",
    "title": "Χίλιες και μία λέξεις, με τον Πάνο Δημάκη",
    "author": "pod.gr",
@@ -484,6 +536,20 @@
    "newest": 1798786800000
   },
   {
+   "feed": "https://feeds.captivate.fm/theatromeangeligeorgia/",
+   "title": "Θέατρο με Αγγελή Γεωργία, ραδιοφωνικά θεατρικά έργα",
+   "author": "Γεωργια Αγγελή",
+   "image": "https://artwork.captivate.fm/74fdead8-0f21-4023-83fc-099ca3821c21/UOSrUk0fv8TvnDrYQswMtzRK.jpg",
+   "language": "en",
+   "categories": [
+    "Arts",
+    "Fiction",
+    "Drama",
+    "Comedy Fiction"
+   ],
+   "newest": 1798786800000
+  },
+  {
    "feed": "https://anchor.fm/s/10084d964/podcast/rss",
    "title": "Ψυχή και Σώμα",
    "author": "LiFO Podcasts",
@@ -494,20 +560,6 @@
     "Fitness"
    ],
    "newest": 1798779600000
-  },
-  {
-   "feed": "https://rss.buzzsprout.com/1904089.rss",
-   "title": "Τα podcasts του Newshub.gr",
-   "author": "newshub.gr",
-   "image": "https://storage.buzzsprout.com/6vo3z3zxg28ja1bbft2ykfa1kwf4?.jpg",
-   "language": "el",
-   "categories": [
-    "News",
-    "News Commentary",
-    "Science",
-    "History"
-   ],
-   "newest": 1798754400000
   },
   {
    "feed": "https://anchor.fm/s/7c5d3ec4/podcast/rss",
@@ -546,32 +598,6 @@
     "Football"
    ],
    "newest": 1798722987000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/r02Ugxuo",
-   "title": "ATHENS VOICE Podcast",
-   "author": "ATHENS VOICE",
-   "image": "https://image.simplecastcdn.com/images/ad7f8fb7-845a-405d-a21e-2efe06228813/222e5be2-203f-4e91-ab87-0405c0509344/3000x3000/fb-20pin-20tetragono.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Arts",
-    "Music"
-   ],
-   "newest": 1798703818000
-  },
-  {
-   "feed": "https://feeds.captivate.fm/theatromeangeligeorgia/",
-   "title": "Θέατρο με Αγγελή Γεωργία, ραδιοφωνικά θεατρικά έργα",
-   "author": "Γεωργια Αγγελή",
-   "image": "https://artwork.captivate.fm/74fdead8-0f21-4023-83fc-099ca3821c21/UOSrUk0fv8TvnDrYQswMtzRK.jpg",
-   "language": "en",
-   "categories": [
-    "Arts",
-    "Fiction",
-    "Drama",
-    "Comedy Fiction"
-   ],
-   "newest": 1798700400000
   },
   {
    "feed": "https://rss.buzzsprout.com/1942324.rss",
@@ -709,18 +735,6 @@
    "newest": 1798440474000
   },
   {
-   "feed": "https://anchor.fm/s/10b0cc1bc/podcast/rss",
-   "title": "40+",
-   "author": "Athens Voice podcast",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44703527/8ef2916dacee39ea.jpg",
-   "language": "el",
-   "categories": [
-    "Health",
-    "Fitness"
-   ],
-   "newest": 1798277400000
-  },
-  {
    "feed": "https://sacredbelt.com/feed/calcio-sbagliato",
    "title": "Calcio Sbagliato",
    "author": "Δημήτρης Χρυσικός, Στέλιος Καρακάσης",
@@ -755,20 +769,6 @@
     "Culture"
    ],
    "newest": 1798035861000
-  },
-  {
-   "feed": "https://feeds.simplecast.com/csbIsi_A",
-   "title": "The Review",
-   "author": "LIFO PODCASTS",
-   "image": "https://image.simplecastcdn.com/images/df1ca884-ab5d-4c87-b120-dc8a9f8066ae/c2814fc5-b8e5-4989-9252-d6a0d7ce7d37/3000x3000/podcast-thereview-avatar-newlow.jpg?aid=rss_feed",
-   "language": "el",
-   "categories": [
-    "Arts",
-    "Performing Arts",
-    "Visual Arts",
-    "Books"
-   ],
-   "newest": 1798002000000
   },
   {
    "feed": "https://rss.buzzsprout.com/2006539.rss",
